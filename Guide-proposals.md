@@ -13,7 +13,7 @@
 * How to get off Google (for individuals)
 * How to get off Google (for groups)
 * How to have secure in-person meetings (phones off and in another room, etc.)
-* Browsers and VPNs (probably replace the current [/research](https://activistchecklist.org/research) page)
+* Browsers and VPNs and Tor (probably replace the current [/research](https://activistchecklist.org/research) page)
 
 ## Other ideas
 
