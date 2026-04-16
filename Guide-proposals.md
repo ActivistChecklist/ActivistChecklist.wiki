@@ -4,6 +4,7 @@
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
 * Vetting & infiltration defense guide
 * Take photos at a protest
+* Digital security for undocumented folks (we'd need an expert on the ground to write this)
 * How to organize using an alias (pseudonym) to keep your legal name private (examples: signing up online to participate in actions, joining Signal groups, showing up to organizing meetings, etc.)
 * How do we organize using Signal - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc.
 * How to do a basic risk assessment
