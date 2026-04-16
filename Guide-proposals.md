@@ -8,6 +8,9 @@
 * How to organize using an alias (pseudonym) to keep your legal name private (examples: signing up online to participate in actions, joining Signal groups, showing up to organizing meetings, etc.)
 * How do we organize using Signal - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc.
 * How to do a basic risk assessment
+* Activist-friendly security cameras (debating whether this will do more harm than good)
+* iPhone security checklist (every setting, minimal explanation)
+* Android security checklist (every setting, minimal explanation)
 * How to make an anonymous email account
 * Digital security for organizations (high level checklist of security systems to put in place and list of tools to consider)
 * How to lead a digital security workshop
@@ -15,6 +18,8 @@
 * How to get off Google (for groups)
 * How to have secure in-person meetings (phones off and in another room, etc.)
 * Browsers and VPNs and Tor (probably replace the current [/research](https://activistchecklist.org/research) page)
+  * Brave Browser configuration guide (“forget me” is on by default for all sites, multiple profiles, one profile for signing in to big tech accounts that is separate from the rest)
+* How to not let yourself go crazy with this stuff and always be paranoid. How to pick the right level of concern.
 
 ## Other ideas
 
@@ -25,7 +30,6 @@
 * How to use social media anonymously
 * Signal for absolute beginners
 * Creating a “go bag”
-* Brave Browser configuration guide (“forget me” is on by default for all sites, multiple profiles, one profile for signing in to big tech accounts that is separate from the rest)
 * GrapheneOS guide
 * What to do if someone you organize with has their phone confiscated (removing them from Signal groups, etc.)
 * Tear gas decontamination protocols
