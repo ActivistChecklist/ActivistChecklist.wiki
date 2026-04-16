@@ -1,5 +1,6 @@
 ## Top ideas (prioritized) 
 
+* How to host a security party with your community/friends
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
 * Vetting & infiltration defense guide
 * Take photos at a protest
