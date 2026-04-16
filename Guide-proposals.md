@@ -20,7 +20,6 @@
 * Browsers and VPNs and Tor (probably replace the current [/research](https://activistchecklist.org/research) page)
 * Brave Browser configuration guide (“forget me” is on by default for all sites, multiple profiles, one profile for signing in to big tech accounts that is separate from the rest)
 * How to not let yourself go crazy with this stuff and always be paranoid. How to pick the right level of concern.
-
 * Activist-friendly security cameras (debating whether this will do more harm than good)
 
 ## Other ideas (not prioritized)
