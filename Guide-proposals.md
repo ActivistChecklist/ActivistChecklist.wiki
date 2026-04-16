@@ -5,6 +5,7 @@
 * Vetting & infiltration defense guide
 * Take photos at a protest
 * How to organize using an alias (pseudonym) to keep your legal name private (examples: signing up online to participate in actions, joining Signal groups, showing up to organizing meetings, etc.)
+* How do we organize using Signal - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc.
 * How to do a basic risk assessment
 * How to make an anonymous email account
 * Digital security for organizations (high level checklist of security systems to put in place and list of tools to consider)
