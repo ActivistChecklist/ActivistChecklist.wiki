@@ -9,6 +9,7 @@
 * How to make an anonymous email account
 * How do we organize using Signal - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc.
 * How to do a basic risk assessment
+* Case studies of actual examples of how this stuff can impact activists
 * iPhone security checklist (every setting, minimal explanation)
 * Android security checklist (every setting, minimal explanation)
 * Digital security for undocumented folks (we'd need an expert on the ground to write this)
