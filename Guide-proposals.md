@@ -15,7 +15,7 @@
 * Digital security for undocumented folks (we'd need an expert on the ground to write this)
 * Digital security for organizations (high level checklist of security systems to put in place and list of tools to consider)
 * How to host a secure zoom call. (Detailed configuration guide for organizing. Discuss trade-offs of webinar vs meeting and having participant names visible vs not.
-* How to lead a digital security workshop
+* How to lead a digital security workshop - information and best practices for trainers and workshop leaders
 * How to have secure in-person meetings (phones off and in another room, etc.). Basic opsec principles.
 * How to get off Google (for individuals)
 * How to get off Google (for groups)
