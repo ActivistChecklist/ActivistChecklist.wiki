@@ -15,6 +15,7 @@
 * Digital security for undocumented folks (we'd need an expert on the ground to write this)
 * Digital security for organizations (high level checklist of security systems to put in place and list of tools to consider)
 * How to host a secure zoom call. (Detailed configuration guide for organizing. Discuss trade-offs of webinar vs meeting and having participant names visible vs not.
+* Video calls - what to use instead of Zoom. Why not to use Jitsi if you can avoid it. How to use Signal video calls (and their limitations). How to use Proton Meet. Overall comparison table at the top with which one is good for which use cases. 
 * How to lead a digital security workshop - information and best practices for trainers and workshop leaders
 * How to have secure in-person meetings (phones off and in another room, etc.). Basic opsec principles.
 * How to get off Google (for individuals)
