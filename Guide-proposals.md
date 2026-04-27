@@ -1,15 +1,18 @@
-## Top ideas (prioritized) 
-
+## ✅ COMPLETE
 * How to host a security party with your community/friends
+
+## Someone has started (check in before you start working on one of these)
+* GrapheneOS guide
+* Case studies page. How this stuff plays out in real life.
+
+## Top ideas (prioritized) 
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
 * Vetting & infiltration defense guide
 * Taking photos at a protest. Risks and trade-offs. (Already half-written in the ICE guide)
-* Case studies page. How this stuff plays out in real life.
 * How to organize using an alias (pseudonym) to keep your legal name private (examples: signing up online to participate in actions, joining Signal groups, showing up to organizing meetings, etc.)
 * How to make an anonymous email account
 * How do we organize using Signal - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc.
 * How to do a basic risk assessment
-* Case studies of actual examples of how this stuff can impact activists
 * iPhone security checklist (every setting, minimal explanation)
 * Android security checklist (every setting, minimal explanation)
 * Digital security for undocumented folks (we'd need an expert on the ground to write this)
@@ -27,7 +30,7 @@
 * Brave Browser configuration guide (“forget me” is on by default for all sites, multiple profiles, one profile for signing in to big tech accounts that is separate from the rest)
 * How to not let yourself go crazy with this stuff and always be paranoid. How to pick the right level of concern.
 * Activist-friendly security cameras (debating whether this will do more harm than good)
-* GrapheneOS guide
+
 
 ## Other ideas (not prioritized)
 
