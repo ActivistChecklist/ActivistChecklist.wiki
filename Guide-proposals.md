@@ -1,11 +1,11 @@
 ## ✅ COMPLETE
 * How to host a security party with your community/friends
 
-## Someone has started (check in before you start working on one of these)
+## ✏️ Someone has started (check in before you start working on one of these)
 * GrapheneOS guide
 * Case studies page. How this stuff plays out in real life.
 
-## Top ideas (prioritized) 
+## ⭐ Top ideas (prioritized) 
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
 * Vetting & infiltration defense guide
 * Taking photos at a protest. Risks and trade-offs. (Already half-written in the ICE guide)
