@@ -5,7 +5,9 @@
 * GrapheneOS guide
 * Case studies page. How this stuff plays out in real life.
 
-## ⭐ Top ideas (prioritized) 
+## ⭐ Top ideas
+Roughly sorted with more important/relevant items near the top
+
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
 * Vetting & infiltration defense guide
 * Taking photos at a protest. Risks and trade-offs. (Already half-written in the ICE guide)
