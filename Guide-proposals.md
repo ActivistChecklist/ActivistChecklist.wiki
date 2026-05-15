@@ -8,6 +8,7 @@
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
 
+* Definitive guide that offers responses to "objections activists usually give when offered privacy/security tools" Try to be brief and hit the main points. Inlcude graphics and design layout so it's more appealing to skim than our other pages.
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
 * Vetting & infiltration defense guide
 * Taking photos at a protest. Risks and trade-offs. (Already half-written in the ICE guide)
