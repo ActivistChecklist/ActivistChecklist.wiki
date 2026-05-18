@@ -29,6 +29,7 @@ Roughly sorted with more important/relevant items near the top
 * Google harm reduction for individuals. How to increase the privacy if you’re going to keep using it.
 * WhatsApp harm reduction (and why you should avoid it if possible)
 * What phone should I get (could include GrapheneOS)
+* Guide specifically on using passkeys
 * Browsers and VPNs and Tor (probably replace the current [/research](https://activistchecklist.org/research) page)
 * Brave Browser configuration guide (“forget me” is on by default for all sites, multiple profiles, one profile for signing in to big tech accounts that is separate from the rest)
 * How to not let yourself go crazy with this stuff and always be paranoid. How to pick the right level of concern.
