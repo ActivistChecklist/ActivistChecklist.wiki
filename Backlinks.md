@@ -56,6 +56,7 @@
 - 2026 Jan - [KQED blog post - privacy roundup](https://www.kqed.org/news/12070405/how-to-protect-your-information-online-in-2026)
 - 2026 Jan - [Truthout - Movement Memos - Kelly Hayes](https://truthout.org/audio/minneapolis-community-defense-is-riding-on-the-learning-edge-of-a-whirlwind/)
 - 2026 Jan - [EFF - Cooper linked to us in his post about "how hackers are fighting back"](https://www.eff.org/deeplinks/2026/01/how-hackers-are-fighting-back-against-ice)
+- 2026 Jan - [Elena Hashman blog post "A beginner's guide to improving your digital security"](https://hashman.ca/security-101/)
 - 2025 Dec - [Cool zine that included our stuff](https://vitalconversations.squarespace.com/episode6) (Vital Conversations)
 - 2025 Dec - [Crimthinc - When the Feds Come to Your City: Standing Up to ICE](https://crimethinc.com/2025/12/03/when-the-feds-come-to-your-city-standing-up-to-ice-a-guide-from-chicago-organizers)
 - 2025 Dec - [Random newsletter included us (peacehouse.net)](https://mailchi.mp/peacehouse.net/jan31_2025-18239961?e=a61560f704)
