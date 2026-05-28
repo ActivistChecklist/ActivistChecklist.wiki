@@ -4,6 +4,7 @@
 * [Free DC](https://bsky.app/profile/freedcproject.bsky.social/post/3m3gfibhftk26)
 * [Truthout](https://truthout.org/audio/minneapolis-community-defense-is-riding-on-the-learning-edge-of-a-whirlwind/)
 * [Crimethinc](https://crimethinc.com/2025/12/03/when-the-feds-come-to-your-city-standing-up-to-ice-a-guide-from-chicago-organizers)
+* [Protect Democracy](https://protectdemocracy.org/work/foundations-safety-and-self-care/)
 * [Catalyst Project](https://collectiveliberation.org/a-trouble-makers-guide/)
 * [Digital Defense Fund (DDF)](https://digitaldefensefund.org/learn)
 * [18MR](https://www.18millionrising.org/2026/lessons-from-mn-report-back/)
@@ -14,6 +15,7 @@
 * [Freedom Trainers](https://freedomtrainers.net/serve-the-people-a-civil-servants-guide/)
 * [KQED](https://www.kqed.org/news/12070405/how-to-protect-your-information-online-in-2026)
 * [Security Planner by Consumer Reports](https://securityplanner.consumerreports.org/tool/more-anonymity-security-help)
+
 
 ## Smaller orgs that have linked to us
 * [Free to Speak for All (via Greenpeace)](https://www.freetospeakforall.org/syllabus-4)
@@ -44,7 +46,8 @@
 * [Indivisible Eastside](https://indivisibleeastside.com/actions-previous-2026/)
 * [Minnesota Mutual Aid Directory](https://www.mnmad.org/guides-information/protesting/)
 
-## News
+## News / Articles / Blogs
+- 2026 Apr - [Protect Democracy - Safety & Self-Care]https://protectdemocracy.org/work/foundations-safety-and-self-care/)
 - 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
 - 2026 Mar - [Kala Mendoza mentioned us in a podcast (The Bánh Mì Chronicles)](https://www.podpage.com/the-banh-mi-chronicles/emergency-episode-how-to-be-vigilant-during-ice-raids-at-airports-protests-and-more-wkala-your/)
 - 2026 Feb - [Palestine Legal added us to their "legal resources for Palestine activists" page](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us)
