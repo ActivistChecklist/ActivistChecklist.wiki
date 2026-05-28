@@ -29,6 +29,7 @@
 * [Dismantle the Military Industrial Complex](https://www.dismantlethemic.org/resources)
 * [Torch Antifa](https://torch-antifa.org/resources/)
 * [The Multiverse School](https://themultiverse.school/x/journalist-security)
+* [Climate Defiance](https://www.climatedefiance.org/trainingseries-1)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
