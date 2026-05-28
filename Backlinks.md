@@ -68,7 +68,7 @@
 - 2025 Oct - [Micah Lee included us](https://micahflee.com/practical-defenses-against-technofascism/)
 - 2025 Jul - [AI Ethics Brief (Montreal) linked to us in an article](https://brief.montrealethics.ai/p/the-ai-ethics-brief-168-the-surveillance)
 - 2025 Jul - [Max Wilber Substack](https://maxwilbert.substack.com/p/how-corporate-repression-works)
-- 2025 Jun - [Nation of Change article](https://www.nationofchange.org/2025/06/05/a-world-without-iphones/) (search "crash course")
+- 2025 Jun - [Nation of Change article](https://www.nationofchange.org/2025/06/05/a-world-without-iphones/) (also on [Common Dreams](https://www.commondreams.org/opinion/screen-time-break-iphone)) (search "crash course") 
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
 
 ## Social Media
