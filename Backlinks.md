@@ -50,6 +50,7 @@
 * [Minnesota Mutual Aid Directory](https://www.mnmad.org/guides-information/protesting/)
 * [Extinction Rebellion Boston](https://www.xrboston.org/news/digital-safety-reference-guide/)
 * [Indivisible Bend](https://www.indivisiblebend.org/action-page)
+* [50501 Rochester Minnesota](https://www.mn50501rochester.org/resources)
 
 ## News / Articles / Blogs
 - 2026 Apr - [Protect Democracy - Safety & Self-Care]https://protectdemocracy.org/work/foundations-safety-and-self-care/)
