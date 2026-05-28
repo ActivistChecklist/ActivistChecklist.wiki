@@ -30,6 +30,7 @@
 * [Torch Antifa](https://torch-antifa.org/resources/)
 * [The Multiverse School](https://themultiverse.school/x/journalist-security)
 * [Climate Defiance](https://www.climatedefiance.org/trainingseries-1)
+* [Democracy Defenders](https://democracydefenders.work/tech.html)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
