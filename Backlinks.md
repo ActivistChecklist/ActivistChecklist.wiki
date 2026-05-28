@@ -14,6 +14,7 @@
 * [Free to Speak for All](https://www.freetospeakforall.org/syllabus-4)
 * [Freedom Trainers](https://freedomtrainers.net/serve-the-people-a-civil-servants-guide/)
 * [KQED](https://www.kqed.org/news/12070405/how-to-protect-your-information-online-in-2026)
+* [Free DC](https://bsky.app/profile/freedcproject.bsky.social/post/3m3gfibhftk26)
 
 ## Smaller orgs that have linked to us
 * [People's Panther Party](https://www.peoplespantherparty.org/resource-center)
@@ -43,31 +44,37 @@
 * [Indivisible Eastside](https://indivisibleeastside.com/actions-previous-2026/)
 * [Minnesota Mutual Aid Directory](https://www.mnmad.org/guides-information/protesting/)
 
-## News & Social Media
-- 2026 May - Calyx Institute [twitter](https://x.com/calyxinstitute/status/2059666619803004982) (and mastodon) linked to our "party" guide
+## News
 - 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
-- 2026 Apr - [Squidtips on YouTube featured screenshots of activist checklist heavily in this video on high risk activism](https://www.youtube.com/watch?v=mkMwTKrtfVQ)
 - 2026 Mar - [Kala Mendoza mentioned us in a podcast (The Bánh Mì Chronicles)](https://www.podpage.com/the-banh-mi-chronicles/emergency-episode-how-to-be-vigilant-during-ice-raids-at-airports-protests-and-more-wkala-your/)
-- 2026 Feb - [Someone on Reddit made a sticker](https://www.reddit.com/r/InfiniteJest/comments/1r0eu9f/paranoid_king_stickers_as_party_prizes/)
 - 2026 Feb - [Palestine Legal added us to their "legal resources for Palestine activists" page](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us)
 - 2026 Feb - [Kelly Hayes gave us a shoutout in her newsletter](https://organizingmythoughts.org/when-the-headlines-change-but-the-violence-doesnt/)
 - 2026 Feb - [Uprising Tide Substack](https://uprisingtide.substack.com/p/fascism-is-here)
 - 2026 Jan - [KQED blog post - privacy roundup](https://www.kqed.org/news/12070405/how-to-protect-your-information-online-in-2026)
 - 2026 Jan - [Truthout - Movement Memos - Kelly Hayes](https://truthout.org/audio/minneapolis-community-defense-is-riding-on-the-learning-edge-of-a-whirlwind/)
-- 2026 Jan - [Kala Mendoza Instagram post](https://www.instagram.com/kalamendoza/p/DTl2K09AFMA/)
 - 2026 Jan - [EFF - Cooper linked to us in his post about "how hackers are fighting back"](https://www.eff.org/deeplinks/2026/01/how-hackers-are-fighting-back-against-ice)
 - 2025 Dec - [Cool zine that included our stuff](https://vitalconversations.squarespace.com/episode6) (Vital Conversations)
 - 2025 Dec - [Crimthinc - When the Feds Come to Your City: Standing Up to ICE](https://crimethinc.com/2025/12/03/when-the-feds-come-to-your-city-standing-up-to-ice-a-guide-from-chicago-organizers)
-- 2025 Dec - [Random newsletter included us](https://mailchi.mp/peacehouse.net/jan31_2025-18239961?e=a61560f704)
-- 2025 Dec - [Reddit post](https://www.reddit.com/r/liberalgunowners/comments/1pf4epf/some_words_of_advice_especially_for_folks_on_this/)
+- 2025 Dec - [Random newsletter included us (peacehouse.net)](https://mailchi.mp/peacehouse.net/jan31_2025-18239961?e=a61560f704)
 - 2025 Oct - [UU newsletter mentioned us](https://sidewithlove.org/action-center-updates/2025/10/7/10725-action-center-update)
 - 2025 Oct - [Micah Lee included us](https://micahflee.com/practical-defenses-against-technofascism/)
-- 2025 Oct - [SquidTips on YouTube includes us in his video description](https://www.youtube.com/watch?v=CXoWzsUkn7o)
-- 2025 Oct - [Instagram plug from @mamasmatterhere](https://www.instagram.com/p/DPXe1QYjU4m/) that got 24k likes
-- 2025 - [Digital Defense Fund linked to us in their external resources](https://digitaldefensefund.org/learn/#external-resources)
 - 2025 Jul - [AI Ethics Brief (Montreal) linked to us in an article](https://brief.montrealethics.ai/p/the-ai-ethics-brief-168-the-surveillance)
 - 2025 Jul - [Max Wilber Substack](https://maxwilbert.substack.com/p/how-corporate-repression-works)
-- 2025 Jun - [Reddit post on r/Keep\_track](https://www.reddit.com/r/Keep_Track/comments/1l8pr1q/trump_is_laying_the_groundwork_for_using_military/)
 - 2025 Jun - [Nation of Change article](https://www.nationofchange.org/2025/06/05/a-world-without-iphones/) (search "crash course")
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
+
+## Social Media
+- 2026 May - Calyx Institute [twitter](https://x.com/calyxinstitute/status/2059666619803004982) (and mastodon) linked to our "party" guide
+- 2026 May - [Instagram @vampireslayereconomics got a ton of likes](https://www.instagram.com/p/DYDLUM4hByG/)
+- 2026 Apr - [SquidTips on YouTube featured screenshots of activist checklist heavily in this video on high risk activism](https://www.youtube.com/watch?v=mkMwTKrtfVQ)
+- 2026 Feb - [Someone on Reddit made a sticker](https://www.reddit.com/r/InfiniteJest/comments/1r0eu9f/paranoid_king_stickers_as_party_prizes/)
+- 2026 Jan - [Kala Mendoza Instagram post](https://www.instagram.com/kalamendoza/p/DTl2K09AFMA/)
+- 2026 Jan - [Kala Mendoza Isntagram image post](https://www.instagram.com/p/DTRUdpQgK4w/)
+- 2025 Dec - [Reddit post](https://www.reddit.com/r/liberalgunowners/comments/1pf4epf/some_words_of_advice_especially_for_folks_on_this/)
+- 2025 Oct - [Free DC on BlueSky before No Kings](https://bsky.app/profile/freedcproject.bsky.social/post/3m3gfibhftk26)
+- 2025 Oct - [SquidTips on YouTube includes us in his video description](https://www.youtube.com/watch?v=CXoWzsUkn7o)
+- 2025 Oct - [Instagram plug from @mamasmatterhere](https://www.instagram.com/p/DPXe1QYjU4m/) that got 24k likes
+- 2025 Jun - [Reddit post on r/Keep\_track](https://www.reddit.com/r/Keep_Track/comments/1l8pr1q/trump_is_laying_the_groundwork_for_using_military/)
+- 2025 Mar - [Indivisible South Orange County made some nice graphics for the info on checklists](https://bsky.app/profile/indivisiblesouthoc.bsky.social/post/3llmanjyr3227)
+- 2025 Mar - [Instagram @LizTheDeveloper really popular post](https://www.instagram.com/p/DHohGpZsNjp/) (24k likes)
 - 2025 Jan - [Reddit post on r/TwoXPreppers](https://www.reddit.com/r/TwoXPreppers/comments/1ido5yq/digital_security_checklist_for_activists_please/)
