@@ -31,6 +31,7 @@
 * [The Multiverse School](https://themultiverse.school/x/journalist-security)
 * [Climate Defiance](https://www.climatedefiance.org/trainingseries-1)
 * [Democracy Defenders](https://democracydefenders.work/tech.html)
+* [Radical-Safety.com](https://www.radical-safety.com/personal-safety) (and [here](https://www.radical-safety.com/digital-security))
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
@@ -54,6 +55,7 @@
 * [50501 Rochester Minnesota](https://www.mn50501rochester.org/resources)
 
 ## News / Articles / Blogs
+- 2026 Jun - [Substack: Rogan's List](https://susanrogan.substack.com/p/the-fbi-comes-for-the-minnesota-resistance)
 - 2026 Apr - [Protect Democracy - Safety & Self-Care]https://protectdemocracy.org/work/foundations-safety-and-self-care/)
 - 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
 - 2026 Mar - [Kala Mendoza mentioned us in a podcast (The Bánh Mì Chronicles)](https://www.podpage.com/the-banh-mi-chronicles/emergency-episode-how-to-be-vigilant-during-ice-raids-at-airports-protests-and-more-wkala-your/)
