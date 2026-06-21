@@ -55,6 +55,7 @@
 * [50501 Rochester Minnesota](https://www.mn50501rochester.org/resources)
 
 ## News / Articles / Blogs
+- 2026 Jun - [Catalyst Project newsletter about police door knocks](https://mailchi.mp/collectiveliberation/agentknocks)
 - 2026 Jun - [Substack: Rogan's List](https://susanrogan.substack.com/p/the-fbi-comes-for-the-minnesota-resistance)
 - 2026 Apr - [Protect Democracy - Safety & Self-Care]https://protectdemocracy.org/work/foundations-safety-and-self-care/)
 - 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
