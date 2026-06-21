@@ -57,7 +57,7 @@
 ## News / Articles / Blogs
 - 2026 Jun - [Catalyst Project newsletter about police door knocks](https://mailchi.mp/collectiveliberation/agentknocks)
 - 2026 Jun - [Substack: Rogan's List](https://susanrogan.substack.com/p/the-fbi-comes-for-the-minnesota-resistance)
-- 2026 Apr - [Protect Democracy - Safety & Self-Care]https://protectdemocracy.org/work/foundations-safety-and-self-care/)
+- 2026 Apr - [Protect Democracy - Safety & Self-Care](https://protectdemocracy.org/work/foundations-safety-and-self-care/)
 - 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
 - 2026 Mar - [Kala Mendoza mentioned us in a podcast (The Bánh Mì Chronicles)](https://www.podpage.com/the-banh-mi-chronicles/emergency-episode-how-to-be-vigilant-during-ice-raids-at-airports-protests-and-more-wkala-your/)
 - 2026 Feb - [Palestine Legal added us to their "legal resources for Palestine activists" page](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us)
