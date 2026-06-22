@@ -51,8 +51,9 @@
 * [Indivisible Eastside](https://indivisibleeastside.com/actions-previous-2026/)
 * [Minnesota Mutual Aid Directory](https://www.mnmad.org/guides-information/protesting/)
 * [Extinction Rebellion Boston](https://www.xrboston.org/news/digital-safety-reference-guide/)
-* [Indivisible Bend](https://www.indivisiblebend.org/action-page)
+* [Indivisible Bend](https://www.indivisiblebend.org/take-action/)
 * [50501 Rochester Minnesota](https://www.mn50501rochester.org/resources)
+* [Mendocino County Rapid Response Network](https://www.mendorrn.org/resourcesrecursos/recursos)
 
 ## News / Articles / Blogs
 - 2026 Jun - [Catalyst Project newsletter about police door knocks](https://mailchi.mp/collectiveliberation/agentknocks)
@@ -80,6 +81,7 @@
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
 
 ## Social Media
+- 2026 Jun - [Popular Reddit post after Minneapolis indictment dropped](https://www.reddit.com/r/50501/comments/1u8h1zy/stand_with_targeted_proimmigrant_activists_in/)
 - 2026 May - Calyx Institute [twitter](https://x.com/calyxinstitute/status/2059666619803004982) (and mastodon) linked to our "party" guide
 - 2026 May - [Instagram @vampireslayereconomics got a ton of likes](https://www.instagram.com/p/DYDLUM4hByG/)
 - 2026 Apr - [SquidTips on YouTube featured screenshots of activist checklist heavily in this video on high risk activism](https://www.youtube.com/watch?v=mkMwTKrtfVQ)
