@@ -11,6 +11,7 @@ Roughly sorted with more important/relevant items near the top
 * Definitive guide that offers responses to "objections activists usually give when offered privacy/security tools" Try to be brief and hit the main points. Inlcude graphics and design layout so it's more appealing to skim than our other pages.
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
 * Vetting & infiltration defense guide
+* What to do if someone you organize with has their phone confiscated (removing them from Signal groups, etc.)
 * Taking photos at a protest. Risks and trade-offs. (Already half-written in the ICE guide)
 * How to organize using an alias (pseudonym) to keep your legal name private (examples: signing up online to participate in actions, joining Signal groups, showing up to organizing meetings, etc.)
 * How to make an anonymous email account
@@ -44,6 +45,5 @@ Roughly sorted with more important/relevant items near the top
 * How to use social media anonymously
 * Signal for absolute beginners
 * Creating a “go bag”
-* What to do if someone you organize with has their phone confiscated (removing them from Signal groups, etc.)
 * Tear gas decontamination protocols
 * PPE for protests
