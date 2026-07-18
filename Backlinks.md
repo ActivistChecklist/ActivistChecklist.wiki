@@ -32,6 +32,7 @@
 * [Climate Defiance](https://www.climatedefiance.org/trainingseries-1)
 * [Democracy Defenders](https://democracydefenders.work/tech.html)
 * [Radical-Safety.com](https://www.radical-safety.com/personal-safety) (and [here](https://www.radical-safety.com/digital-security))
+* [Solarpunk Wiki](https://solarpunk.wikioasis.org/wiki/SPW_Inbox)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
