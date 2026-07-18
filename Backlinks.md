@@ -79,6 +79,7 @@
 - 2026 Apr - [Protect Democracy - Safety & Self-Care](https://protectdemocracy.org/work/foundations-safety-and-self-care/)
 - 2026 Jun - [Substack: Rogan's List](https://susanrogan.substack.com/p/the-fbi-comes-for-the-minnesota-resistance)
 - 2026 Jun - [Catalyst Project newsletter about police door knocks](https://mailchi.mp/collectiveliberation/agentknocks)
+- 2026 Jun - [Crimethinc - ICE rapid response guide from Portland](https://crimethinc.com/2026/07/16/protecting-your-neighbors-by-following-ice-vehicles-a-guide-from-the-bay-area) and [zine](https://cdn.crimethinc.com/assets/articles/2026/07/16/move-ice-get-out-the-bay_print_black_and_white.pdf)
 
 ## Social Media
 - 2025 Jan - [Reddit post on r/TwoXPreppers](https://www.reddit.com/r/TwoXPreppers/comments/1ido5yq/digital_security_checklist_for_activists_please/)
