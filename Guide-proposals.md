@@ -1,6 +1,6 @@
 ## ✅ COMPLETE
-* How to host a security party with your community/friends
-* WhatsApp
+* [How to host a security party with your community/friends](https://activistchecklist.org/party/)
+* [WhatsApp harm reduction](https://activistchecklist.org/whatsapp/)
 
 ## ✏️ Someone has started (check in before you start working on one of these)
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
@@ -31,7 +31,6 @@ Roughly sorted with more important/relevant items near the top
 * How to get off Google (for individuals)
 * How to get off Google (for groups)
 * Google harm reduction for individuals. How to increase the privacy if you’re going to keep using it.
-* WhatsApp harm reduction (and why you should avoid it if possible)
 * What phone should I get (could include GrapheneOS)
 * Guide specifically on using passkeys
 * Browsers and VPNs and Tor (probably replace the current [/research](https://activistchecklist.org/research) page)
