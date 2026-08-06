@@ -2,14 +2,15 @@
 * How to host a security party with your community/friends
 
 ## ✏️ Someone has started (check in before you start working on one of these)
-* GrapheneOS guide
-* Case studies page. How this stuff plays out in real life.
+* Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
+* Android security checklist (every setting, minimal explanation)
 
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
 
-* Definitive guide that offers responses to "objections activists usually give when offered privacy/security tools" Try to be brief and hit the main points. Inlcude graphics and design layout so it's more appealing to skim than our other pages.
-* Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
+* Definitive guide that offers responses to "objections activists usually give when offered privacy/security tools" Try to be brief and hit the main points. Include graphics and design layout so it's more appealing to skim than our other pages.
+* GrapheneOS guide
+* Case studies page. How this stuff plays out in real life.
 * Vetting & infiltration defense guide
 * How to raise money securely for mutual aid
 * What to do if someone you organize with has their phone confiscated (removing them from Signal groups, etc.)
@@ -19,7 +20,6 @@ Roughly sorted with more important/relevant items near the top
 * How do we organize using Signal - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc.
 * How to do a basic risk assessment
 * iPhone security checklist (every setting, minimal explanation)
-* Android security checklist (every setting, minimal explanation)
 * Digital security for undocumented folks (we'd need an expert on the ground to write this)
 * Digital security for organizations (high level checklist of security systems to put in place and list of tools to consider)
 * How to host a secure zoom call. (Detailed configuration guide for organizing. Discuss trade-offs of webinar vs meeting and having participant names visible vs not.
