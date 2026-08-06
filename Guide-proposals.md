@@ -1,9 +1,11 @@
 ## ✅ COMPLETE
 * How to host a security party with your community/friends
+* WhatsApp
 
 ## ✏️ Someone has started (check in before you start working on one of these)
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
 * Android security checklist (every setting, minimal explanation)
+* VPNs
 
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
