@@ -22,6 +22,7 @@ Roughly sorted with more important/relevant items near the top
 * How to make an anonymous email account
 * How do we organize using Signal - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc.
 * How to do a basic risk assessment
+* Risks of using social media (should also be a checklist item: uninstall the apps, don't put info on there!)
 * iPhone security checklist (every setting, minimal explanation)
 * Digital security for undocumented folks (we'd need an expert on the ground to write this)
 * Digital security for organizations (high level checklist of security systems to put in place and list of tools to consider)
