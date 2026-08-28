@@ -33,12 +33,13 @@
 * [Democracy Defenders](https://democracydefenders.work/tech.html)
 * [Radical-Safety.com](https://www.radical-safety.com/personal-safety) (and [here](https://www.radical-safety.com/digital-security))
 * [Solarpunk Wiki](https://solarpunk.wikioasis.org/wiki/SPW_Inbox)
+* [TransWorldExpress wiki - crossing borders](https://transworldexpress.org/wiki/Crossing_Borders)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
 * [Metro DC DSA](https://mdcdsa.org/abortion-access/)
 * [Mass 50501](https://www.mass50501.org/resources)
-* [Missouri 5051](https://missouri5050.one/) (linked in nav menu)
+* [Missouri 50501](https://missouri5050.one/) (linked in nav menu)
 * [Keystone Indivisible](https://keystoneindivisible.org/resources/)
 * [Free WA](https://www.freewaproject.org/resources)
 * [Northeast LA Alliance for Democracy](https://www.nelafordemocracy.org/resources)
@@ -55,6 +56,8 @@
 * [Indivisible Bend](https://www.indivisiblebend.org/take-action/)
 * [50501 Rochester Minnesota](https://www.mn50501rochester.org/resources)
 * [Mendocino County Rapid Response Network](https://www.mendorrn.org/resourcesrecursos/recursos)
+* [OPIRG](https://www.opirgbrock.com/resources1)
+* [Twin Ports Rapid Response](https://twinportsrapidresponse.org/tech.html)
 
 ## News / Articles / Blogs
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
@@ -63,6 +66,7 @@
 - 2025 Jul - [AI Ethics Brief (Montreal) linked to us in an article](https://brief.montrealethics.ai/p/the-ai-ethics-brief-168-the-surveillance)
 - 2025 Oct - [Micah Lee included us](https://micahflee.com/practical-defenses-against-technofascism/)
 - 2025 Oct - [UU newsletter mentioned us](https://sidewithlove.org/action-center-updates/2025/10/7/10725-action-center-update)
+- 2026 Nov - [Grassroots International article on digital security](https://grassrootsonline.org/learning_hub/responding-protecting-each-other/)
 - 2025 Dec - [Random newsletter included us (peacehouse.net)](https://mailchi.mp/peacehouse.net/jan31_2025-18239961?e=a61560f704)
 - 2025 Dec - [Crimthinc - When the Feds Come to Your City: Standing Up to ICE](https://crimethinc.com/2025/12/03/when-the-feds-come-to-your-city-standing-up-to-ice-a-guide-from-chicago-organizers)
 - 2025 Dec - [Cool zine that included our stuff](https://vitalconversations.squarespace.com/episode6) (Vital Conversations)
