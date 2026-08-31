@@ -9,6 +9,7 @@ If you are looking to get involved with writing/editing guides, check out the [c
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
 * Android security checklist (every setting, minimal explanation)
 * Which phone should I use? Burner vs just securing my phone? Cape/phreeli?
+* How to make an anonymous email account
 
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
@@ -21,7 +22,6 @@ Roughly sorted with more important/relevant items near the top
 * What to do if someone you organize with has their phone confiscated (removing them from Signal groups, etc.)
 * Taking photos at a protest. Risks and trade-offs. (Already half-written in the ICE guide)
 * How to organize using an alias (pseudonym) to keep your legal name private (examples: signing up online to participate in actions, joining Signal groups, showing up to organizing meetings, etc.)
-* How to make an anonymous email account
 * How do we organize using Signal - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc.
 * How to do a basic risk assessment
 * Risks of using social media (should also be a checklist item: uninstall the apps, don't put info on there!)
