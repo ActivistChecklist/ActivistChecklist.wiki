@@ -1,3 +1,5 @@
+If you are looking to get involved with writing/editing guides, check out the [contributor handbook](https://docs.activistchecklist.org/).
+
 ## ✅ COMPLETE
 * [How to host a security party with your community/friends](https://activistchecklist.org/party/)
 * [WhatsApp harm reduction](https://activistchecklist.org/whatsapp/)
