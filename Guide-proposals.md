@@ -10,12 +10,12 @@ If you are looking to get involved with writing/editing guides, check out the [c
 * Android security checklist (every setting, minimal explanation)
 * Which phone should I use? Burner vs just securing my phone? Cape/phreeli?
 * How to make an anonymous email account
+* GrapheneOS guide
 
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
 
 * Definitive guide that offers responses to "objections activists usually give when offered privacy/security tools" Try to be brief and hit the main points. Include graphics and design layout so it's more appealing to skim than our other pages.
-* GrapheneOS guide
 * Case studies page. How this stuff plays out in real life.
 * Vetting & infiltration defense guide
 * How to raise money securely for mutual aid
