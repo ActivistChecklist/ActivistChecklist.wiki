@@ -19,7 +19,7 @@
 * [50501 National](https://50501.co/learn/hub/digital-security-safety-is-for-everyone/)
 
 
-## Smaller orgs that have linked to us
+## Smaller orgs/sites that have linked to us
 * [Free to Speak for All (via Greenpeace)](https://www.freetospeakforall.org/syllabus-4)
 * [People's Panther Party](https://www.peoplespantherparty.org/resource-center)
 * [Expert Voices Together](https://expertvoicestogether.org/journalist/resources)
@@ -36,6 +36,7 @@
 * [Solarpunk Wiki](https://solarpunk.wikioasis.org/wiki/SPW_Inbox)
 * [TransWorldExpress wiki - crossing borders](https://transworldexpress.org/wiki/Crossing_Borders)
 * [Avow Texas](https://avowtexas.org/navigating-criminalization/)
+* [Power and Protect Safety Library](https://www.powerandprotect.org/resources#home/resource-details/6848a6735526f702fc483edd/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
