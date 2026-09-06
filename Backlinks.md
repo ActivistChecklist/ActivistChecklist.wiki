@@ -35,6 +35,7 @@
 * [Radical-Safety.com](https://www.radical-safety.com/personal-safety) (and [here](https://www.radical-safety.com/digital-security))
 * [Solarpunk Wiki](https://solarpunk.wikioasis.org/wiki/SPW_Inbox)
 * [TransWorldExpress wiki - crossing borders](https://transworldexpress.org/wiki/Crossing_Borders)
+* [Avow Texas abortion resources](https://avowtexas.org/navigating-criminalization/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
