@@ -38,6 +38,7 @@
 * [Avow Texas](https://avowtexas.org/navigating-criminalization/)
 * [Power and Protect Safety Library](https://www.powerandprotect.org/resources#home/resource-details/6848a6735526f702fc483edd/)
 * [We Are Already Gathered](https://wearealreadygathered.info/#resources)
+* [Activist Handbook](https://activisthandbook.org/tools/security)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
