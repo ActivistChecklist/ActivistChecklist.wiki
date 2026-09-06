@@ -16,6 +16,7 @@
 * [KQED](https://www.kqed.org/news/12070405/how-to-protect-your-information-online-in-2026)
 * [Security Planner by Consumer Reports](https://securityplanner.consumerreports.org/tool/more-anonymity-security-help)
 * [National Network of Abortion Funds](https://abortionfunds.org/power-in-our-hands-collective-care-you/) - 2026 Jan
+* [50501 National](https://50501.co/learn/hub/digital-security-safety-is-for-everyone/)
 
 
 ## Smaller orgs that have linked to us
