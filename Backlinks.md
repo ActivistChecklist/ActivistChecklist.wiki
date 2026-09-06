@@ -37,6 +37,7 @@
 * [TransWorldExpress wiki - crossing borders](https://transworldexpress.org/wiki/Crossing_Borders)
 * [Avow Texas](https://avowtexas.org/navigating-criminalization/)
 * [Power and Protect Safety Library](https://www.powerandprotect.org/resources#home/resource-details/6848a6735526f702fc483edd/)
+* [We Are Already Gathered](https://wearealreadygathered.info/#resources)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
