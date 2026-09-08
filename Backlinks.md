@@ -45,6 +45,7 @@
 * [Metro DC DSA](https://mdcdsa.org/abortion-access/)
 * [Mass 50501](https://www.mass50501.org/resources)
 * [Missouri 50501](https://missouri5050.one/) (linked in nav menu)
+* [Minnesota 50501](https://linktr.ee/MN50501)
 * [Keystone Indivisible](https://keystoneindivisible.org/resources/)
 * [Free WA](https://www.freewaproject.org/resources)
 * [Northeast LA Alliance for Democracy](https://www.nelafordemocracy.org/resources)
