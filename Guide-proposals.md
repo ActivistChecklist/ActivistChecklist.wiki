@@ -1,9 +1,9 @@
 If you are looking to get involved with writing/editing guides, check out the [contributor handbook](https://docs.activistchecklist.org/).
 
 ## ✅ COMPLETE
-* [How to host a security party with your community/friends](https://activistchecklist.org/party/)
-* [WhatsApp harm reduction](https://activistchecklist.org/whatsapp/)
-* [VPNs for Activists](https://activistchecklist.org/vpn/)
+* 2026 Apr - [How to host a security party with your community/friends](https://activistchecklist.org/party/)
+* 2026 May - [WhatsApp harm reduction](https://activistchecklist.org/whatsapp/)
+* 2026 Aug - [VPNs for Activists](https://activistchecklist.org/vpn/)
 
 ## ✏️ Someone has started (check in before you start working on one of these)
 * Recommended tech collaboration tools for community activist groups (emails, docs, newsletters, CRM, etc.)
