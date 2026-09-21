@@ -71,14 +71,14 @@
 * [Fight Back Eugene](https://eugenetogetherstrong.org/action-items/protest-ice/)
 * [Neighborhood Anarchist Collective](https://neighborhoodanarchists.org/)
 
-## News / Articles / Blogs
+## News / Articles / Blogs / Podcsts
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
 - 2025 Jun - [Nation of Change article](https://www.nationofchange.org/2025/06/05/a-world-without-iphones/) (also on [Common Dreams](https://www.commondreams.org/opinion/screen-time-break-iphone)) (search "crash course") 
 - 2025 Jul - [Max Wilber Substack](https://maxwilbert.substack.com/p/how-corporate-repression-works)
 - 2025 Jul - [AI Ethics Brief (Montreal) linked to us in an article](https://brief.montrealethics.ai/p/the-ai-ethics-brief-168-the-surveillance)
 - 2025 Oct - [Micah Lee included us](https://micahflee.com/practical-defenses-against-technofascism/)
 - 2025 Oct - [UU newsletter mentioned us](https://sidewithlove.org/action-center-updates/2025/10/7/10725-action-center-update)
-- 2026 Nov - [Grassroots International article on digital security](https://grassrootsonline.org/learning_hub/responding-protecting-each-other/)
+- 2025 Nov - [Grassroots International article on digital security](https://grassrootsonline.org/learning_hub/responding-protecting-each-other/)
 - 2025 Dec - [Random newsletter included us (peacehouse.net)](https://mailchi.mp/peacehouse.net/jan31_2025-18239961?e=a61560f704)
 - 2025 Dec - [Crimthinc - When the Feds Come to Your City: Standing Up to ICE](https://crimethinc.com/2025/12/03/when-the-feds-come-to-your-city-standing-up-to-ice-a-guide-from-chicago-organizers)
 - 2025 Dec - [Cool zine that included our stuff](https://vitalconversations.squarespace.com/episode6) (Vital Conversations)
@@ -93,6 +93,7 @@
 - 2026 Feb - [Kelly Hayes gave us a shoutout in her newsletter](https://organizingmythoughts.org/when-the-headlines-change-but-the-violence-doesnt/)
 - 2026 Feb - [Palestine Legal added us to their "legal resources for Palestine activists" page](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us)
 - 2026 Mar - [Kala Mendoza mentioned us in a podcast (The Bánh Mì Chronicles)](https://www.podpage.com/the-banh-mi-chronicles/emergency-episode-how-to-be-vigilant-during-ice-raids-at-airports-protests-and-more-wkala-your/)
+- 2026 Mar - [Futures Forum podcast - Sensemaking as Solidarity: Liz Neeley on cutting through noise to meet the moment](https://podimo.com/en/shows/futures-ampqif/episode/2bf24fc9-8013-51cc-a6c9-ea06d0f54a59)
 - 2026 Apr - [Protect Democracy Operational Security for Coalitions](https://protectdemocracy.org/wp-content/uploads/2026/04/FINAL_-Security-Coalition-Guide-copy.pdf)
 - 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
 - 2026 Apr - [Protect Democracy - Safety & Self-Care](https://protectdemocracy.org/work/foundations-safety-and-self-care/)
