@@ -36,6 +36,7 @@ Roughly sorted with more important/relevant items near the top
 * **How to have secure in-person meetings** (phones off and in another room, etc.). Basic opsec principles.
 * **How to get off Google (for individuals)**
 * **How to get off Google (for groups)**
+* **How to organize your community group with Signal** - including a link to https://bitp.art and explanaiton of how to use it for community organizing.
 * **Google harm reduction for individuals**. How to increase the privacy if you’re going to keep using it.
 * **What phone should I get** (could include GrapheneOS)
 * **Guide specifically on using passkeys**
