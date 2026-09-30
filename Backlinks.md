@@ -41,6 +41,7 @@
 * [Activist Handbook](https://activisthandbook.org/tools/security)
 * [AI Whistleblowing Initiative](https://aiwi.org/know-your-rights-whistleblowing-in-ai/#communications)
 * [Othering & Belonging Conference at UC Berkeley](https://belonging.berkeley.edu/conference)
+* [Beautiful Trouble](https://beautifultrouble.org/toolbox/pt/tool/practice-digital-self-defence)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
