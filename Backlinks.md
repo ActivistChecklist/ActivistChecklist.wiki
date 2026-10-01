@@ -72,7 +72,7 @@
 * [Colorado Front Range Sunlight (anti-ICE)](https://frontrangesunlight.com/onboarding/)
 * [Southwest Idaho's Cybersecurity Meetup](https://idasec.org/)
 * [Buffalo Immigrant & Refugee Defense](https://linktr.ee/BIRDwatch)
-* [Fight Back Eugene](https://eugenetogetherstrong.org/action-items/protest-ice/)
+* [Eugene Stronger Together](https://eugenetogetherstrong.org/action-items/protest-ice/)
 * [Neighborhood Anarchist Collective](https://neighborhoodanarchists.org/)
 * [Philly Socialists](https://www.phillysocialists.org/)
 
