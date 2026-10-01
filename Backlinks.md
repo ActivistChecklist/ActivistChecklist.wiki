@@ -43,6 +43,7 @@
 * [Othering & Belonging Conference at UC Berkeley](https://belonging.berkeley.edu/conference)
 * [Beautiful Trouble](https://beautifultrouble.org/toolbox/pt/tool/practice-digital-self-defence)
 * [HAIS report on immigrant defense](https://hias.org/wp-content/uploads/Supporting-Immigrant-Neighbors-in-Your-City-9.23.26-1.pdf)
+* [Civic Tech Field Guide)(https://civictech.guide/projects/activist-checklist)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
