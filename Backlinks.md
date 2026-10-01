@@ -73,6 +73,7 @@
 * [Buffalo Immigrant & Refugee Defense](https://linktr.ee/BIRDwatch)
 * [Fight Back Eugene](https://eugenetogetherstrong.org/action-items/protest-ice/)
 * [Neighborhood Anarchist Collective](https://neighborhoodanarchists.org/)
+* [Philly Socialists](https://www.phillysocialists.org/)
 
 ## News / Articles / Blogs / Podcasts / Reports
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
