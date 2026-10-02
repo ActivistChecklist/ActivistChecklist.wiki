@@ -75,8 +75,9 @@
 * [Eugene Stronger Together](https://eugenetogetherstrong.org/action-items/protest-ice/)
 * [Neighborhood Anarchist Collective](https://neighborhoodanarchists.org/)
 * [Philly Socialists](https://www.phillysocialists.org/)
+* [CNY Solidarity Coalition](https://www.cnysolidarity.org/2026/10/01/event-newsletter-oct-1-oct-8-2026/)
 
-## News / Articles / Blogs / Podcasts / Reports
+## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
 - 2025 Jun - [Nation of Change article](https://www.nationofchange.org/2025/06/05/a-world-without-iphones/) (also on [Common Dreams](https://www.commondreams.org/opinion/screen-time-break-iphone)) (search "crash course") 
 - 2025 Jul - [Max Wilber Substack](https://maxwilbert.substack.com/p/how-corporate-repression-works)
@@ -107,6 +108,7 @@
 - 2026 Jul - [De-googling article from bookshop in Greenfield, MA](https://redistro.org/how-to-degoogle-and-remove-ai/)
 - 2026 Jul - [Crimethinc - ICE rapid response guide from Bay Area](https://crimethinc.com/2026/07/16/protecting-your-neighbors-by-following-ice-vehicles-a-guide-from-the-bay-area) and [zine](https://cdn.crimethinc.com/assets/articles/2026/07/16/move-ice-get-out-the-bay_print_black_and_white.pdf)
 - 2026 Sep - [We Are Purposeful - Weaving Decolonial Feminist Tech for Survival, Care & Resistance]
+- 20206 Oct - [CNY Solidarity Coalition newsletter](https://www.cnysolidarity.org/2026/10/01/event-newsletter-oct-1-oct-8-2026/)
 
 ## Social Media
 - 2025 Jan - [Reddit post on r/TwoXPreppers](https://www.reddit.com/r/TwoXPreppers/comments/1ido5yq/digital_security_checklist_for_activists_please/)
