@@ -52,7 +52,7 @@
 * [Missouri 50501](https://missouri5050.one/) (linked in nav menu)
 * [Minnesota 50501](https://linktr.ee/MN50501)
 * [Keystone Indivisible](https://keystoneindivisible.org/resources/)
-* [Free WA](https://www.freewaproject.org/resources)
+* [Free Washington Project](https://www.freewaproject.org/resources)
 * [Northeast LA Alliance for Democracy](https://www.nelafordemocracy.org/resources)
 * [Denver ICE Watch](https://denvericewatch.com/resources)
 * [Mesa Valley Indivisible](https://www.mesavalleyindivisible.org/new-page-1)
