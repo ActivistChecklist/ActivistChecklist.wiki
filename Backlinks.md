@@ -17,7 +17,7 @@
 * [Security Planner by Consumer Reports](https://securityplanner.consumerreports.org/tool/more-anonymity-security-help)
 * [National Network of Abortion Funds](https://abortionfunds.org/power-in-our-hands-collective-care-you/) - 2026 Jan
 * [50501 National](https://50501.co/learn/hub/digital-security-safety-is-for-everyone/)
-
+* [Legal Aid Society NY - Digital Forensics Lab](https://digitalforensicslas.substack.com/p/vpn-ban-injunction-2nd-circuit-rules)
 
 ## Smaller orgs/sites that have linked to us
 * [Free to Speak for All (via Greenpeace)](https://www.freetospeakforall.org/syllabus-4)
@@ -47,6 +47,7 @@
 * [Lambda Legal - Best Practices for Safe Protesting](https://lambdalegal.org/wp-content/uploads/2025/06/Best_Practices_For_Safe_Protesting.pdf)
 * [American Association of University Professors - Center for the Defense of Academic Freedom - Doxxing defense guide](https://www.aaup.org/sites/default/files/2026-05/Digital_Security_First_Steps.pdf)
 * [Resistance Reader](https://resistancereader.com/)
+* [Liminal Works](https://www.liminal-works.org/movement-safety-guides-resources)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
