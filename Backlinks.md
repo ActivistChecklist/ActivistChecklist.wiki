@@ -77,6 +77,7 @@
 * [Philly Socialists](https://www.phillysocialists.org/)
 * [CNY Solidarity Coalition](https://www.cnysolidarity.org/2026/10/01/event-newsletter-oct-1-oct-8-2026/)
 * [North Seattle Progressives](https://northseattleprogressives.org/resources/)
+* [Summit County Utah - Pro-Active Alliance](https://proactivealliance.org/)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
