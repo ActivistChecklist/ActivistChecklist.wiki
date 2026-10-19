@@ -48,6 +48,7 @@
 * [American Association of University Professors - Center for the Defense of Academic Freedom - Doxxing defense guide](https://www.aaup.org/sites/default/files/2026-05/Digital_Security_First_Steps.pdf)
 * [Resistance Reader](https://resistancereader.com/)
 * [Liminal Works](https://www.liminal-works.org/movement-safety-guides-resources)
+* [Stop Forced Labour](https://stopforcedlabour.org/take-action)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
