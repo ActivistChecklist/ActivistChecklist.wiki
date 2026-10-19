@@ -46,6 +46,7 @@
 * [Civic Tech Field Guide](https://civictech.guide/projects/activist-checklist)
 * [Lambda Legal - Best Practices for Safe Protesting](https://lambdalegal.org/wp-content/uploads/2025/06/Best_Practices_For_Safe_Protesting.pdf)
 * [American Association of University Professors - Center for the Defense of Academic Freedom - Doxxing defense guide](https://www.aaup.org/sites/default/files/2026-05/Digital_Security_First_Steps.pdf)
+* [Resistance Reader](https://resistancereader.com/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
