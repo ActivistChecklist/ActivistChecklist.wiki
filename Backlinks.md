@@ -113,11 +113,15 @@
 - 2026 Apr - [Protect Democracy - Safety & Self-Care](https://protectdemocracy.org/work/foundations-safety-and-self-care/)
 - 2026 Jun - [Substack: Rogan's List](https://susanrogan.substack.com/p/the-fbi-comes-for-the-minnesota-resistance)
 - 2026 Jun - [Catalyst Project newsletter about police door knocks](https://mailchi.mp/collectiveliberation/agentknocks)
+- 2026 Jul - [[Green Unionism - Resisting Trump, MAGA, Fascism, and Dictatorship](https://greenunionism.org/PDF/Resistance2/Resisting%20Trump%204.1.9.pdf)
 - 2026 Jul - [De-googling article from bookshop in Greenfield, MA](https://redistro.org/how-to-degoogle-and-remove-ai/)
 - 2026 Jul - [Crimethinc - ICE rapid response guide from Bay Area](https://crimethinc.com/2026/07/16/protecting-your-neighbors-by-following-ice-vehicles-a-guide-from-the-bay-area) and [zine](https://cdn.crimethinc.com/assets/articles/2026/07/16/move-ice-get-out-the-bay_print_black_and_white.pdf)
 - 2026 Jul - [Indivisible - Immigrant Justice Summer Workbook](https://indivisible.org/wp-content/uploads/2026/07/Indivisible_ImmigrationJusticeSummer_Workbook_2026.pdf)
 - 2026 Sep - [We Are Purposeful - Weaving Decolonial Feminist Tech for Survival, Care & Resistance]
-- 20206 Oct - [CNY Solidarity Coalition newsletter](https://www.cnysolidarity.org/2026/10/01/event-newsletter-oct-1-oct-8-2026/)
+- 2026 Oct - [CNY Solidarity Coalition newsletter](https://www.cnysolidarity.org/2026/10/01/event-newsletter-oct-1-oct-8-2026/)
+- 2026 Oct - [Legal Aid Society NY - Digital Forensics Lab - VPN Ban Injunction, 2nd Circuit Rules on Manual Searches of Devices at the Border, Andrew Guthrie Ferguson Answers 5 Questions & More
+](https://digitalforensicslas.substack.com/p/vpn-ban-injunction-2nd-circuit-rules)
+- 2026 Oct - [If your group’s Instagram goes dark mid-protest: The backup plan to build first](https://veritybeat.com/instagram-account-suspension-backup-plan/)
 
 ## Social Media
 - 2025 Jan - [Reddit post on r/TwoXPreppers](https://www.reddit.com/r/TwoXPreppers/comments/1ido5yq/digital_security_checklist_for_activists_please/)
@@ -137,6 +141,3 @@
 - 2026 May - [Instagram @vampireslayereconomics got a ton of likes](https://www.instagram.com/p/DYDLUM4hByG/)
 - 2026 May - Calyx Institute [twitter](https://x.com/calyxinstitute/status/2059666619803004982) (and mastodon) linked to our "party" guide
 - 2026 Jun - [Popular Reddit post after Minneapolis indictment dropped](https://www.reddit.com/r/50501/comments/1u8h1zy/stand_with_targeted_proimmigrant_activists_in/)
-- 2026 Oct - [Legal Aid Society NY - Digital Forensics Lab - VPN Ban Injunction, 2nd Circuit Rules on Manual Searches of Devices at the Border, Andrew Guthrie Ferguson Answers 5 Questions & More
-](https://digitalforensicslas.substack.com/p/vpn-ban-injunction-2nd-circuit-rules)
-- 2026 Oct - [If your group’s Instagram goes dark mid-protest: The backup plan to build first](https://veritybeat.com/instagram-account-suspension-backup-plan/)
