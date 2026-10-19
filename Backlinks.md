@@ -134,3 +134,4 @@
 - 2026 May - [Instagram @vampireslayereconomics got a ton of likes](https://www.instagram.com/p/DYDLUM4hByG/)
 - 2026 May - Calyx Institute [twitter](https://x.com/calyxinstitute/status/2059666619803004982) (and mastodon) linked to our "party" guide
 - 2026 Jun - [Popular Reddit post after Minneapolis indictment dropped](https://www.reddit.com/r/50501/comments/1u8h1zy/stand_with_targeted_proimmigrant_activists_in/)
+- 2026 Oct - [If your group’s Instagram goes dark mid-protest: The backup plan to build first](https://veritybeat.com/instagram-account-suspension-backup-plan/)
