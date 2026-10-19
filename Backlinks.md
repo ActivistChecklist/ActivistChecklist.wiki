@@ -111,6 +111,7 @@
 - 2026 Jun - [Catalyst Project newsletter about police door knocks](https://mailchi.mp/collectiveliberation/agentknocks)
 - 2026 Jul - [De-googling article from bookshop in Greenfield, MA](https://redistro.org/how-to-degoogle-and-remove-ai/)
 - 2026 Jul - [Crimethinc - ICE rapid response guide from Bay Area](https://crimethinc.com/2026/07/16/protecting-your-neighbors-by-following-ice-vehicles-a-guide-from-the-bay-area) and [zine](https://cdn.crimethinc.com/assets/articles/2026/07/16/move-ice-get-out-the-bay_print_black_and_white.pdf)
+- 2026 Jul - [Indivisible - Immigrant Justice Summer Workbook](https://indivisible.org/wp-content/uploads/2026/07/Indivisible_ImmigrationJusticeSummer_Workbook_2026.pdf)
 - 2026 Sep - [We Are Purposeful - Weaving Decolonial Feminist Tech for Survival, Care & Resistance]
 - 20206 Oct - [CNY Solidarity Coalition newsletter](https://www.cnysolidarity.org/2026/10/01/event-newsletter-oct-1-oct-8-2026/)
 
