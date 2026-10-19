@@ -44,6 +44,7 @@
 * [Beautiful Trouble](https://beautifultrouble.org/toolbox/pt/tool/practice-digital-self-defence)
 * [HAIS report on immigrant defense](https://hias.org/wp-content/uploads/Supporting-Immigrant-Neighbors-in-Your-City-9.23.26-1.pdf)
 * [Civic Tech Field Guide](https://civictech.guide/projects/activist-checklist)
+* [American Association of University Professors - Center for the Defense of Academic Freedom - Doxxing defense guide](https://www.aaup.org/sites/default/files/2026-05/Digital_Security_First_Steps.pdf)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
