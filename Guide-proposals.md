@@ -24,7 +24,8 @@ Roughly sorted with more important/relevant items near the top
 * **Phone confiscation:** What to do if someone you organize with has their phone confiscated (removing them from Signal groups, etc.)
 * **Taking photos at a protest**. Risks and trade-offs. (Already half-written in the ICE guide)
 * **How to organize using an alias** (pseudonym) to keep your legal name private (examples: signing up online to participate in actions, joining Signal groups, showing up to organizing meetings, etc.)
-* **How do we organize using Signal** - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc.
+* **How do we organize using Signal** - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc. Member badges. 
+* **How to create a numberless Signal account**
 * **How to do a basic risk assessment**
 * **Risks of using social media** (should also be a checklist item: uninstall the apps, don't put info on there!)
 * **iPhone security checklist** (every setting, minimal explanation)
