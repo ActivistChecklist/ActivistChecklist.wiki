@@ -97,6 +97,7 @@
 - 2025 Dec - [Random newsletter included us (peacehouse.net)](https://mailchi.mp/peacehouse.net/jan31_2025-18239961?e=a61560f704)
 - 2025 Dec - [Crimthinc - When the Feds Come to Your City: Standing Up to ICE](https://crimethinc.com/2025/12/03/when-the-feds-come-to-your-city-standing-up-to-ice-a-guide-from-chicago-organizers)
 - 2025 Dec - [Cool zine that included our stuff](https://vitalconversations.squarespace.com/episode6) (Vital Conversations)
+- 2025 - [Streetwise & Steady Workbook - Daniel Hunter & Eileen Flanagan](https://commonslibrary.org/wp-content/uploads/Streetwise-Steady-A-Workbook-for-Action-Peacekeepers-or-Event-Marshals-Daniel-Hunter-and-Eileen-Flanagan.pdf)
 - 2026 Jan - [Gaslit Nation Podcast](https://gaslitnation.substack.com/p/the-history-of-resistance-we-arent-f32)
 - 2026 Jan - [New America blog post - Top 6 Digital Safety and Privacy Tips for Advocacy Orgs](https://www.newamerica.org/insights/top-6-digital-safety-and-privacy-tips-for-advocacy-orgs/)
 - 2026 Jan - [Elena Hashman blog post "A beginner's guide to improving your digital security"](https://hashman.ca/security-101/)
