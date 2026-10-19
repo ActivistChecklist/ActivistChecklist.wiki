@@ -44,6 +44,7 @@
 * [Beautiful Trouble](https://beautifultrouble.org/toolbox/pt/tool/practice-digital-self-defence)
 * [HAIS report on immigrant defense](https://hias.org/wp-content/uploads/Supporting-Immigrant-Neighbors-in-Your-City-9.23.26-1.pdf)
 * [Civic Tech Field Guide](https://civictech.guide/projects/activist-checklist)
+* [Lambda Legal - Best Practices for Safe Protesting](https://lambdalegal.org/wp-content/uploads/2025/06/Best_Practices_For_Safe_Protesting.pdf)
 * [American Association of University Professors - Center for the Defense of Academic Freedom - Doxxing defense guide](https://www.aaup.org/sites/default/files/2026-05/Digital_Security_First_Steps.pdf)
 
 ## Local groups
