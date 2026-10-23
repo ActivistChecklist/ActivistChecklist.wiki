@@ -85,6 +85,7 @@
 * [Summit County Utah - Pro-Active Alliance](https://proactivealliance.org/)
 * [Connecticut Immigrant Support Network - Travel/flight security](https://ctimmigrants.base44.app/TravelFlightSecurity)
 * [Sioux Falls Mutual Aid](https://www.siouxfallsmutualaid.org/resources/#digital-security)
+* [50501 Orange County](https://50501oc.com/setting-up-signal-for-secure-communications/)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
