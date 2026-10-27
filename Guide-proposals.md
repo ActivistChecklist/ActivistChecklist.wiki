@@ -16,6 +16,7 @@ If you are looking to get involved with writing/editing guides, check out the [c
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
 
+* **Why use Signal disappearing messages**: Would love to have a deep dive on the importance of data minimization and the 3 steps needed to turn it on (Enable by default, delete old threads, enable for old threads).
 * **How to navigate AI**. Which features to keep disabled (Google). When to give AI access to your services (rarely). Which AI tools to use that support more privacy. Link to our AI 
 * **Handling objections**. Definitive guide that offers responses to "objections activists usually give when offered privacy/security tools" Try to be brief and hit the main points. Include graphics and design layout so it's more appealing to skim than our other pages.
 * **Case studies** page. How this stuff plays out in real life.
