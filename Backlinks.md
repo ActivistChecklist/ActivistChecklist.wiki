@@ -12,7 +12,7 @@
 * [Pal Legal](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us)
 * [The Commons Social Change Library](https://commonslibrary.org/streetwise-steady-a-workbook-for-action-peacekeepers-or-event-marshals/)
 * [Calyx Institute](https://xcancel.com/calyxinstitute/status/2059666619803004982)
-* [Freedom Trainers](https://freedomtrainers.net/serve-the-people-a-civil-servants-guide/)
+* [Freedom Trainers](https://freedomtrainers.net/serve-the-people-a-civil-servants-guide/) and [here](https://freedomtrainers.net/what-next/)
 * [KQED](https://www.kqed.org/news/12070405/how-to-protect-your-information-online-in-2026)
 * [Security Planner by Consumer Reports](https://securityplanner.consumerreports.org/tool/more-anonymity-security-help)
 * [National Network of Abortion Funds](https://abortionfunds.org/power-in-our-hands-collective-care-you/) - 2026 Jan
