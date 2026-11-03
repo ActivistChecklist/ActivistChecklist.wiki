@@ -49,6 +49,7 @@
 * [Resistance Reader](https://resistancereader.com/)
 * [Liminal Works](https://www.liminal-works.org/movement-safety-guides-resources)
 * [Stop Forced Labour](https://stopforcedlabour.org/take-action)
+* [HOPE: Harnessing Our Power to End Political Violence](https://www.endpoliticalviolence.org/election-defense)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
