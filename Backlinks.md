@@ -92,6 +92,7 @@
 * [Organize Oakland County](https://www.organizeoc.org/) (Michigan)
 * [Tech Workers Coalition Portland](https://techworkerscoalition.org/events/learn-basic-privacy-digital-security-practices/)
 * [Distributed Sound Collective](https://distributedsoundcollective.org/Misc-Links)
+* [Bull City Indivisible](https://bullcityindivisible.substack.com/p/emergency-community-call-to-action)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
