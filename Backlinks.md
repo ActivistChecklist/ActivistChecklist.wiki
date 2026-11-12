@@ -50,6 +50,7 @@
 * [Liminal Works](https://www.liminal-works.org/movement-safety-guides-resources)
 * [Stop Forced Labour](https://stopforcedlabour.org/take-action)
 * [HOPE: Harnessing Our Power to End Political Violence](https://www.endpoliticalviolence.org/election-defense)
+* [Tech Workers Coalition Portland](https://techworkerscoalition.org/events/learn-basic-privacy-digital-security-practices/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
