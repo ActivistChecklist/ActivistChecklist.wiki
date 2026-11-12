@@ -152,6 +152,7 @@
 - 2026 Feb - [Someone on Reddit made a sticker](https://www.reddit.com/r/InfiniteJest/comments/1r0eu9f/paranoid_king_stickers_as_party_prizes/)
 - 2026 Apr - [SquidTips on YouTube featured screenshots of activist checklist heavily in this video on high risk activism](https://www.youtube.com/watch?v=mkMwTKrtfVQ)
 - 2026 Mar - [Blog post on removing query params](https://shreyasminocha.me/blog/yes-no-teamblind)
+- 2026 Mar - [Mijente mentioned the project on Instagram](https://www.instagram.com/p/DWSWm0IFFnm/?img_index=10)
 - 2026 May - [Instagram @vampireslayereconomics got a ton of likes](https://www.instagram.com/p/DYDLUM4hByG/)
 - 2026 May - Calyx Institute [twitter](https://x.com/calyxinstitute/status/2059666619803004982) (and mastodon) linked to our "party" guide
 - 2026 Jun - [Popular Reddit post after Minneapolis indictment dropped](https://www.reddit.com/r/50501/comments/1u8h1zy/stand_with_targeted_proimmigrant_activists_in/)
