@@ -101,10 +101,11 @@
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
+- 2025 Apr - [Digital Self Defense 101: Activist Metadata](https://liorcolclough.substack.com/p/weaponizing-metadata-pt-1-digital)
 - 2025 Jun - [Nation of Change article](https://www.nationofchange.org/2025/06/05/a-world-without-iphones/) (also on [Common Dreams](https://www.commondreams.org/opinion/screen-time-break-iphone)) (search "crash course") 
 - 2025 Jul - [Max Wilber Substack](https://maxwilbert.substack.com/p/how-corporate-repression-works)
 - 2025 Jul - [AI Ethics Brief (Montreal) linked to us in an article](https://brief.montrealethics.ai/p/the-ai-ethics-brief-168-the-surveillance)
-- 2025 AUg - [EarthRights International - post about preparing for politcal repression](https://earthrights.org/blog/political-retaliation-is-a-growing-risk-in-the-us-heres-how-environmental-advocates-can-prepare/)
+- 2025 Aug - [EarthRights International - post about preparing for politcal repression](https://earthrights.org/blog/political-retaliation-is-a-growing-risk-in-the-us-heres-how-environmental-advocates-can-prepare/)
 - 2025 Oct - [Micah Lee - post about Technofascism](https://micahflee.com/practical-defenses-against-technofascism/)
 - 2025 Oct - [UU newsletter mentioned us](https://sidewithlove.org/action-center-updates/2025/10/7/10725-action-center-update)
 - 2025 Nov - [Grassroots International article on digital security](https://grassrootsonline.org/learning_hub/responding-protecting-each-other/)
