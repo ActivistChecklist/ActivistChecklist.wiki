@@ -18,6 +18,7 @@
 * [National Network of Abortion Funds](https://abortionfunds.org/power-in-our-hands-collective-care-you/) - 2026 Jan
 * [50501 National](https://50501.co/learn/hub/digital-security-safety-is-for-everyone/)
 * [Legal Aid Society NY - Digital Forensics Lab](https://digitalforensicslas.substack.com/p/vpn-ban-injunction-2nd-circuit-rules)
+* [Civil Liberties Defense Center](https://cldc.org/defending-democracy-in-the-streets/)
 
 ## Smaller orgs/sites that have linked to us
 * [Free to Speak for All (via Greenpeace)](https://www.freetospeakforall.org/syllabus-4)
@@ -134,6 +135,7 @@
 - 2026 Oct - [Legal Aid Society NY - Digital Forensics Lab - VPN Ban Injunction, 2nd Circuit Rules on Manual Searches of Devices at the Border, Andrew Guthrie Ferguson Answers 5 Questions & More
 ](https://digitalforensicslas.substack.com/p/vpn-ban-injunction-2nd-circuit-rules)
 - 2026 Oct - [If your group’s Instagram goes dark mid-protest: The backup plan to build first](https://veritybeat.com/instagram-account-suspension-backup-plan/)
+- 2026 Nov - [Defending Democracy in the Streets](https://cldc.org/defending-democracy-in-the-streets/)
 
 ## Social Media
 - 2025 Jan - [Reddit post on r/TwoXPreppers](https://www.reddit.com/r/TwoXPreppers/comments/1ido5yq/digital_security_checklist_for_activists_please/)
