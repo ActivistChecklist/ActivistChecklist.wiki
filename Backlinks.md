@@ -53,6 +53,7 @@
 * [HOPE: Harnessing Our Power to End Political Violence](https://www.endpoliticalviolence.org/election-defense)
 * [Constitutional Communications](https://constitutionalcommunications.org/)
 * [All Our Bodies](https://allourbodies.health/resources)
+* [The Ombudsperson for Bashkir Peoples’ Rights](https://bashkortrights.com/legal-info/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
