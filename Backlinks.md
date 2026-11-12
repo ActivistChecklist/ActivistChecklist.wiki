@@ -96,6 +96,7 @@
 * [Distributed Sound Collective](https://distributedsoundcollective.org/Misc-Links)
 * [Bull City Indivisible](https://bullcityindivisible.substack.com/p/emergency-community-call-to-action)
 * [Everyone Belongs Here](https://www.everyonebelongshere.net/physician-advocacy/organize-support) (based in Bay Area)
+* [350 Vermont](https://www.350vermont.org/350vt-blog/migrant-justice-climate-justice)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
