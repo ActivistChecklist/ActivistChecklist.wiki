@@ -99,6 +99,7 @@
 * [Everyone Belongs Here](https://www.everyonebelongshere.net/physician-advocacy/organize-support) (based in Bay Area)
 * [350 Vermont](https://www.350vermont.org/350vt-blog/migrant-justice-climate-justice)
 * [NYC Action Medical](https://nycactionmedical.com/resources/)
+* [Great Milwaukee Synod (Lutheran Church)](https://milwaukeesynod.org/immigration/)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
