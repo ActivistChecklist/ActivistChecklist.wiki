@@ -54,6 +54,7 @@
 * [Constitutional Communications](https://constitutionalcommunications.org/)
 * [All Our Bodies](https://allourbodies.health/resources)
 * [The Ombudsperson for Bashkir Peoples’ Rights](https://bashkortrights.com/legal-info/)
+* [Makeshift Mag](https://makeshiftmag.net/resources)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
