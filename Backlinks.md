@@ -58,6 +58,7 @@
 * [Open Briefing - Holistic Security Guidance for ICE/Migra Rapid Response Work](https://openbriefing.gitbook.io/holistic-security-for-rapid-response-networks/digital-threats-and-mitigations)
 * [Visualize America](https://americavisualized.com/take-action/)
 * [Education & Democracy United](https://educationdemocracy.org/actions-resources/)
+* [Grief Work Support](https://griefworksupport.com/more-resources)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
