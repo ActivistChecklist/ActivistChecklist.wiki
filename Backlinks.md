@@ -118,6 +118,7 @@
 * [North Kitsap Indivisible (Washington)](https://nkindivisible.com/resources/know-your-rights-and-activism-guides/)
 * [Indy Solidarity (Michigan)](https://indysolidarity.com/resources)
 * [Indivisible Lincoln Square (Chicago)](https://indivisiblelincolnsquare.com/resources/security-essentials/)
+* [Indivisible Alta-Pasadena](https://www.indivisible-alta-pasadena.org/march-2026/)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
