@@ -105,6 +105,7 @@
 * [NYC Action Medical](https://nycactionmedical.com/resources/)
 * [Great Milwaukee Synod (Lutheran Church)](https://milwaukeesynod.org/immigration/)
 * [Fingers Lake People's Union (NY)](https://erbapps.com/resources.html)
+* [We Will Win NYC](https://wewillwin.nyc/mside/)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
