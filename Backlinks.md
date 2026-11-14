@@ -120,6 +120,7 @@
 * [Indy Solidarity (Michigan)](https://indysolidarity.com/resources)
 * [Indivisible Lincoln Square (Chicago)](https://indivisiblelincolnsquare.com/resources/security-essentials/)
 * [Indivisible Alta-Pasadena](https://www.indivisible-alta-pasadena.org/march-2026/)
+* [Good Trouble Lives on (Minnesota)](https://www.goodtroublelivesonmn.com/activist-tools)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
