@@ -59,6 +59,7 @@
 * [Visualize America](https://americavisualized.com/take-action/)
 * [Education & Democracy United](https://educationdemocracy.org/actions-resources/)
 * [Grief Work Support](https://griefworksupport.com/more-resources)
+* [Fired But Fighting](https://firedbutfighting.org/resources)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
