@@ -56,6 +56,7 @@
 * [The Ombudsperson for Bashkir Peoples’ Rights](https://bashkortrights.com/legal-info/)
 * [Makeshift Mag](https://makeshiftmag.net/resources)
 * [Open Briefing - Holistic Security Guidance for ICE/Migra Rapid Response Work](https://openbriefing.gitbook.io/holistic-security-for-rapid-response-networks/digital-threats-and-mitigations)
+* [Visualize America](https://americavisualized.com/take-action/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
