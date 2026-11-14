@@ -112,6 +112,10 @@
 * [Mountain Action Invidisible (Colorado)](https://www.mountainactionindivisible.org/resources)
 * [Northern Action (Minnesota)](https://northernaction.org/action.html)
 * [Occupy MN](https://www.occupymn.org/community-defense/)
+* [Civic Action Hub Maryland](https://civicactionhubmd.com/home/resources/securing-your-privacy-online/)
+* [Democracy Defenders Northern MN](https://democracydefenders.work/tech.html)
+* [Youth Response (Illinois)](https://youthresp.com/resources#safety)
+* [North Kitsap Indivisible (Washington)](https://nkindivisible.com/resources/know-your-rights-and-activism-guides/)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
