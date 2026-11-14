@@ -7,7 +7,7 @@
 * [Protect Democracy](https://protectdemocracy.org/work/foundations-safety-and-self-care/) and their ([OpSec guide](https://protectdemocracy.org/wp-content/uploads/2026/04/FINAL_-Security-Coalition-Guide-copy.pdf))
 * [Catalyst Project](https://collectiveliberation.org/a-trouble-makers-guide/)
 * [Digital Defense Fund (DDF)](https://digitaldefensefund.org/learn)
-* [18MR](https://www.18millionrising.org/2026/lessons-from-mn-report-back/)
+* [18 Million Rising](https://www.18millionrising.org/2026/lessons-from-mn-report-back/)
 * [Fight for the Future](https://touchgrass.fightforthefuture.org/protesting-under-fascism/)
 * [Pal Legal](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us)
 * [The Commons Social Change Library](https://commonslibrary.org/streetwise-steady-a-workbook-for-action-peacekeepers-or-event-marshals/)
