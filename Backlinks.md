@@ -144,6 +144,7 @@
 - 2026 Feb - [Heathens Against Hate - In Solidarity With ICE’s Victims](https://www.heathensagainsthate.com/in-solidarity-with-ices-victims/)
 - 2026 Mar - [Kala Mendoza mentioned us in a podcast (The Bánh Mì Chronicles)](https://www.podpage.com/the-banh-mi-chronicles/emergency-episode-how-to-be-vigilant-during-ice-raids-at-airports-protests-and-more-wkala-your/)
 - 2026 Mar - [Futures Forum podcast - Sensemaking as Solidarity: Liz Neeley on cutting through noise to meet the moment](https://podimo.com/en/shows/futures-ampqif/episode/2bf24fc9-8013-51cc-a6c9-ea06d0f54a59)
+- 2026 Mar - [Creator Safety Guide: Best practices for documenting demonstrations, violence, and communities in crisis](https://newscreatorcorps.org/2026/03/creator-safety-guide-protests-demonstrations-emergencies-crisis/)
 - 2026 Apr - [Protect Democracy Operational Security for Coalitions](https://protectdemocracy.org/wp-content/uploads/2026/04/FINAL_-Security-Coalition-Guide-copy.pdf)
 - 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
 - 2026 Apr - [Protect Democracy - Safety & Self-Care](https://protectdemocracy.org/work/foundations-safety-and-self-care/)
