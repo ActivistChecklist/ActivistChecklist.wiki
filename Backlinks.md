@@ -111,6 +111,7 @@
 * [HTX Coalition (Houston)](https://htxcoalition.us/prepare.html)
 * [Mountain Action Invidisible (Colorado)](https://www.mountainactionindivisible.org/resources)
 * [Northern Action (Minnesota)](https://northernaction.org/action.html)
+* [Occupy MN](https://www.occupymn.org/community-defense/)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
