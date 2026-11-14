@@ -131,6 +131,7 @@
 - 2026 Feb - [Uprising Tide Substack](https://uprisingtide.substack.com/p/fascism-is-here)
 - 2026 Feb - [Kelly Hayes gave us a shoutout in her newsletter](https://organizingmythoughts.org/when-the-headlines-change-but-the-violence-doesnt/)
 - 2026 Feb - [Palestine Legal added us to their "legal resources for Palestine activists" page](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us)
+- 2026 Feb - [Heathens Against Hate - In Solidarity With ICE’s Victims](https://www.heathensagainsthate.com/in-solidarity-with-ices-victims/)
 - 2026 Mar - [Kala Mendoza mentioned us in a podcast (The Bánh Mì Chronicles)](https://www.podpage.com/the-banh-mi-chronicles/emergency-episode-how-to-be-vigilant-during-ice-raids-at-airports-protests-and-more-wkala-your/)
 - 2026 Mar - [Futures Forum podcast - Sensemaking as Solidarity: Liz Neeley on cutting through noise to meet the moment](https://podimo.com/en/shows/futures-ampqif/episode/2bf24fc9-8013-51cc-a6c9-ea06d0f54a59)
 - 2026 Apr - [Protect Democracy Operational Security for Coalitions](https://protectdemocracy.org/wp-content/uploads/2026/04/FINAL_-Security-Coalition-Guide-copy.pdf)
