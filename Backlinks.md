@@ -121,6 +121,7 @@
 * [Indivisible Lincoln Square (Chicago)](https://indivisiblelincolnsquare.com/resources/security-essentials/)
 * [Indivisible Alta-Pasadena](https://www.indivisible-alta-pasadena.org/march-2026/)
 * [Good Trouble Lives on (Minnesota)](https://www.goodtroublelivesonmn.com/activist-tools)
+* [DeFlock SF](https://deflocksf.org/resources/opsec)
 
 ## International
 * Ireland - [Dyski Organise](https://dyskiorganise.co.uk/)
