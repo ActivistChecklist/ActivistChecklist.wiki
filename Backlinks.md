@@ -53,7 +53,6 @@
 * [HOPE: Harnessing Our Power to End Political Violence](https://www.endpoliticalviolence.org/election-defense)
 * [Constitutional Communications](https://constitutionalcommunications.org/)
 * [All Our Bodies](https://allourbodies.health/resources)
-* [The Ombudsperson for Bashkir Peoples’ Rights](https://bashkortrights.com/legal-info/)
 * [Makeshift Mag](https://makeshiftmag.net/resources)
 * [Open Briefing - Holistic Security Guidance for ICE/Migra Rapid Response Work](https://openbriefing.gitbook.io/holistic-security-for-rapid-response-networks/digital-threats-and-mitigations)
 * [Visualize America](https://americavisualized.com/take-action/)
@@ -123,6 +122,10 @@
 * [Indivisible Alta-Pasadena](https://www.indivisible-alta-pasadena.org/march-2026/)
 * [Good Trouble Lives on (Minnesota)](https://www.goodtroublelivesonmn.com/activist-tools)
 
+## International
+* Ireland - [Dyski Organise](https://dyskiorganise.co.uk/)
+* Russian - [The Ombudsperson for Bashkir Peoples’ Rights](https://bashkortrights.com/legal-info/)
+
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
 - 2025 Apr - [Digital Self Defense 101: Activist Metadata](https://liorcolclough.substack.com/p/weaponizing-metadata-pt-1-digital)
@@ -155,6 +158,7 @@
 - 2026 Apr - [Protect Democracy Operational Security for Coalitions](https://protectdemocracy.org/wp-content/uploads/2026/04/FINAL_-Security-Coalition-Guide-copy.pdf)
 - 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
 - 2026 Apr - [Protect Democracy - Safety & Self-Care](https://protectdemocracy.org/work/foundations-safety-and-self-care/)
+- 2026 Apr - [Sixty Inches from Center - Resources Towards Solidarity: Indianapolis](https://sixtyinchesfromcenter.org/resources-towards-solidarity-indianapolis-in/)
 - 2026 Jun - [Substack: Rogan's List](https://susanrogan.substack.com/p/the-fbi-comes-for-the-minnesota-resistance)
 - 2026 Jun - [Catalyst Project newsletter about police door knocks](https://mailchi.mp/collectiveliberation/agentknocks)
 - 2026 Jul - [[Green Unionism - Resisting Trump, MAGA, Fascism, and Dictatorship](https://greenunionism.org/PDF/Resistance2/Resisting%20Trump%204.1.9.pdf)
