@@ -71,6 +71,7 @@
 * [Chrysalis One Witche's Journey](https://chrysalis1witchesjourney.blog/resources-further-reading/community-seeking-engaging-building/)
 * [October 22 Coalition](https://october22.org/)
 * [Charity and Security](https://charityandsecurity.org/know-your-rights/civil-society-resilience-resources/)
+* [Urban Indigenous Collective](https://urbanindigenouscollective.org/resource-library#:~:text=Steps%20to%20Take)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
