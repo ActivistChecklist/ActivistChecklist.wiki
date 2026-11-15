@@ -155,6 +155,7 @@
 - 2025 Jul - [Max Wilber Substack](https://maxwilbert.substack.com/p/how-corporate-repression-works)
 - 2025 Jul - [AI Ethics Brief (Montreal) linked to us in an article](https://brief.montrealethics.ai/p/the-ai-ethics-brief-168-the-surveillance)
 - 2025 Aug - [EarthRights International - post about preparing for politcal repression](https://earthrights.org/blog/political-retaliation-is-a-growing-risk-in-the-us-heres-how-environmental-advocates-can-prepare/)
+- 2025 Sep - [Lightbox Collaborative](https://www.lightboxcollaborative.com/2025/09/29/bookmark-this-crisis-comms-tools-for-white-house-attacks-on-nonprofits/)
 - 2025 Oct - [Micah Lee - post about Technofascism](https://micahflee.com/practical-defenses-against-technofascism/)
 - 2025 Oct - [UU newsletter mentioned us](https://sidewithlove.org/action-center-updates/2025/10/7/10725-action-center-update)
 - 2025 Oct - [Jon Camfield - Digital Go-Bag](https://www.joncamfield.com/blog/2025.10/digital-go-bag.html)
