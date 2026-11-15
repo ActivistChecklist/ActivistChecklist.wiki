@@ -75,6 +75,7 @@
 * [Advocacy Institute](https://hi.advocacy-institute.org/protect-yourself-against-ice/)
 * [DemNerds](https://demnerds.org/cybersecurity/field-guide/)
 * [Cyber Security for Humans](https://cybersec4humans.com/resources#:~:text=Activist%20Checklist)
+* [Roadmap Consulting](https://roadmapconsulting.org/legal-resources-for-nonprofit-organizations/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
@@ -183,6 +184,7 @@
 - 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
 - 2026 Apr - [Protect Democracy - Safety & Self-Care](https://protectdemocracy.org/work/foundations-safety-and-self-care/)
 - 2026 Apr - [Sixty Inches from Center - Resources Towards Solidarity: Indianapolis](https://sixtyinchesfromcenter.org/resources-towards-solidarity-indianapolis-in/)
+- 2026 Apr - [Consultants for Good - How Nonprofits Can Support Staff Amid Travel Disruptions](https://directory.consultants4good.com/articles/how-nonprofits-can-support-staff-amid-travel-disruptions)
 - 2026 Jun - [Substack: Rogan's List](https://susanrogan.substack.com/p/the-fbi-comes-for-the-minnesota-resistance)
 - 2026 Jun - [Catalyst Project newsletter about police door knocks](https://mailchi.mp/collectiveliberation/agentknocks)
 - 2026 Jul - [[Green Unionism - Resisting Trump, MAGA, Fascism, and Dictatorship](https://greenunionism.org/PDF/Resistance2/Resisting%20Trump%204.1.9.pdf)
