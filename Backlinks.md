@@ -76,6 +76,7 @@
 * [DemNerds](https://demnerds.org/cybersecurity/field-guide/)
 * [Cyber Security for Humans](https://cybersec4humans.com/resources#:~:text=Activist%20Checklist)
 * [Roadmap Consulting](https://roadmapconsulting.org/legal-resources-for-nonprofit-organizations/)
+* [Scholars for Social Justice](https://www.scholarsforsocialjustice.com/no-kings#:~:text=Digital%20Security%20Checklist)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
