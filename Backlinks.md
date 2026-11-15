@@ -178,6 +178,7 @@
 - 2026 Jan - [Truthout - Movement Memos - Kelly Hayes](https://truthout.org/audio/minneapolis-community-defense-is-riding-on-the-learning-edge-of-a-whirlwind/)
 - 2026 Jan - [KQED blog post - privacy roundup](https://www.kqed.org/news/12070405/how-to-protect-your-information-online-in-2026)
 - 2026 Jan - [National Network of Abortion Funds - "Power in Our Hands: Collective Care + You"](https://abortionfunds.org/power-in-our-hands-collective-care-you/)
+- 2026 Jan - [Is Signal Still Safe to Use?](https://stupidsexyprivacy.com/is-signal-still-safe-to-use#:~:text=this%20page%20on%20the%20Activist%20Checklist)
 - 2026 Feb - [Uprising Tide Substack](https://uprisingtide.substack.com/p/fascism-is-here)
 - 2026 Feb - [Kelly Hayes gave us a shoutout in her newsletter](https://organizingmythoughts.org/when-the-headlines-change-but-the-violence-doesnt/)
 - 2026 Feb - [Palestine Legal added us to their "legal resources for Palestine activists" page](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us)
