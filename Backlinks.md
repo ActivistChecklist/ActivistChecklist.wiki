@@ -70,6 +70,7 @@
 * [Resistance News Digest Substack](https://resistancenewsdigest.substack.com/p/resistance-resources)
 * [Chrysalis One Witche's Journey](https://chrysalis1witchesjourney.blog/resources-further-reading/community-seeking-engaging-building/)
 * [October 22 Coalition](https://october22.org/)
+* [Charity and Security](https://charityandsecurity.org/know-your-rights/civil-society-resilience-resources/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
