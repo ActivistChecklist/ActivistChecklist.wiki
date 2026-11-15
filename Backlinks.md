@@ -80,6 +80,7 @@
 * [The Narrow Path](https://readnarrowpath.com/resources/external/step-1/#:~:text=ActivistChecklist.org)
 * [We The Builders](https://wethebuilders.org/posts/one-year-since#:~:text=guides)
 * [Your Phone At the Protest](https://yourphoneattheprotest.com/#:~:text=Activist%20Checklist%3A%20Prepare%20for%20a%20Protest)
+* [Rebecca Williams guide on burner phones](https://rebeccawilliams.info/burner-phone-101/#:~:text=Activist%20Checklist%3A%20Secondary%20Phone)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
@@ -100,7 +101,7 @@
 * [Indivisible Eastside](https://indivisibleeastside.com/actions-previous-2026/)
 * [Minnesota Mutual Aid Directory](https://www.mnmad.org/guides-information/protesting/)
 * [Extinction Rebellion Boston](https://www.xrboston.org/news/digital-safety-reference-guide/)
-* [Indivisible Bend](https://www.indivisiblebend.org/take-action/)
+* [Indivisible Bend](https://www.indivisiblebend.org/take-action/) and [here](https://thevocalseniority.org/action-page#:~:text=Digital%20Security)
 * [50501 Rochester Minnesota](https://www.mn50501rochester.org/resources)
 * [Mendocino County Rapid Response Network](https://www.mendorrn.org/resourcesrecursos/recursos)
 * [OPIRG](https://www.opirgbrock.com/resources1)
@@ -146,6 +147,7 @@
 * [Louisville SURJ](https://www.louisvillesurj.org/) (in the footer)
 * [50501 Ventura County](https://50501vc.org/wp-content/uploads/2026/02/OpSec-Guide-5FEB2026.pdf)
 * [Housing Works NYC](https://www.housingworks.org/advocacy/ice-out-of-new-york-resources)
+* [NLG Humbolt County](https://nlg.org/humboldtca/resources#:~:text=Signal%20Security%20Checklist)
 
 ## International
 * Ireland - [Dyski Organise](https://dyskiorganise.co.uk/)
@@ -153,6 +155,7 @@
 * Australia - [CounterAct](https://counteract.org.au/resources/safety-wellbeing/digital-privacy/)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
+- 2025 Mar - [The Nexus of Privacy](https://thenexusofprivacy.net/notes-on-organizing-in-the-fediverses/#:~:text=Digital%20Security%20Checklists%20for%20Activists)
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
 - 2025 Apr - [Digital Self Defense 101: Activist Metadata](https://liorcolclough.substack.com/p/weaponizing-metadata-pt-1-digital)
 - 2025 Jun - [Nation of Change article](https://www.nationofchange.org/2025/06/05/a-world-without-iphones/) (also on [Common Dreams](https://www.commondreams.org/opinion/screen-time-break-iphone)) (search "crash course") 
