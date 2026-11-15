@@ -72,6 +72,7 @@
 * [October 22 Coalition](https://october22.org/)
 * [Charity and Security](https://charityandsecurity.org/know-your-rights/civil-society-resilience-resources/)
 * [Urban Indigenous Collective](https://urbanindigenouscollective.org/resource-library#:~:text=Steps%20to%20Take)
+* [Advocacy Institute](https://hi.advocacy-institute.org/protect-yourself-against-ice/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
