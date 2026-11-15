@@ -128,6 +128,7 @@
 * [Indivisible Alta-Pasadena](https://www.indivisible-alta-pasadena.org/march-2026/)
 * [Good Trouble Lives on (Minnesota)](https://www.goodtroublelivesonmn.com/activist-tools)
 * [DeFlock SF](https://deflocksf.org/resources/opsec)
+* [Louisville SURJ](https://www.louisvillesurj.org/) (in the footer)
 
 ## International
 * Ireland - [Dyski Organise](https://dyskiorganise.co.uk/)
