@@ -63,6 +63,7 @@
 * [Law Help NY](https://www.lawhelpny.org/resource/how-stay-safe-if-you-are-activist-or-helping-others)
 * [Privacy Activist Toolkit](https://privacyactivistkit.org/activist-checklists) - Adjusted our guides for a stricter threat model
 * [Humans Not Biz](https://humansnot.biz/topics/resources/digital-safety/)
+* [Act on Climate Change](https://www.becomeaclimateactivist.org/all-posts/keeping-safe-at-protests)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
