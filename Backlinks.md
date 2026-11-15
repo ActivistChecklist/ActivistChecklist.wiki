@@ -69,6 +69,7 @@
 * [Conscious Citizen](https://www.theconsciouscitizens.org/activist-checklist/)
 * [Resistance News Digest Substack](https://resistancenewsdigest.substack.com/p/resistance-resources)
 * [Chrysalis One Witche's Journey](https://chrysalis1witchesjourney.blog/resources-further-reading/community-seeking-engaging-building/)
+* [October 22 Coalition](https://october22.org/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
