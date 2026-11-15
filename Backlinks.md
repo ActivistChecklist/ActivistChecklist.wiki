@@ -78,6 +78,8 @@
 * [Roadmap Consulting](https://roadmapconsulting.org/legal-resources-for-nonprofit-organizations/)
 * [Scholars for Social Justice](https://www.scholarsforsocialjustice.com/no-kings#:~:text=Digital%20Security%20Checklist)
 * [The Narrow Path](https://readnarrowpath.com/resources/external/step-1/#:~:text=ActivistChecklist.org)
+* [We The Builders](https://wethebuilders.org/posts/one-year-since#:~:text=guides)
+* [Your Phone At the Protest](https://yourphoneattheprotest.com/#:~:text=Activist%20Checklist%3A%20Prepare%20for%20a%20Protest)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
