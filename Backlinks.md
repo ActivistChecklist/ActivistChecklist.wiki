@@ -129,6 +129,7 @@
 * [Good Trouble Lives on (Minnesota)](https://www.goodtroublelivesonmn.com/activist-tools)
 * [DeFlock SF](https://deflocksf.org/resources/opsec)
 * [Louisville SURJ](https://www.louisvillesurj.org/) (in the footer)
+* [50501 Ventura County](https://50501vc.org/wp-content/uploads/2026/02/OpSec-Guide-5FEB2026.pdf)
 
 ## International
 * Ireland - [Dyski Organise](https://dyskiorganise.co.uk/)
