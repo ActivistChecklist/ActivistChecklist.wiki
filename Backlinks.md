@@ -74,6 +74,7 @@
 * [Urban Indigenous Collective](https://urbanindigenouscollective.org/resource-library)
 * [Advocacy Institute](https://hi.advocacy-institute.org/protect-yourself-against-ice/)
 * [DemNerds](https://demnerds.org/cybersecurity/field-guide/)
+* [Cyber Security for Humans](https://cybersec4humans.com/resources#:~:text=Activist%20Checklist)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
