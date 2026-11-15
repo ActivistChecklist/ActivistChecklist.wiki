@@ -134,6 +134,7 @@
 ## International
 * Ireland - [Dyski Organise](https://dyskiorganise.co.uk/)
 * Russian - [The Ombudsperson for Bashkir Peoples’ Rights](https://bashkortrights.com/legal-info/)
+* Australia - [CounterAct](https://counteract.org.au/resources/safety-wellbeing/digital-privacy/)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Apr - [Hood Communist linked to us in an article](https://hoodcommunist.org/2025/04/17/dhs-targets-black-muslim-activist-border-policing-political-repression/)
