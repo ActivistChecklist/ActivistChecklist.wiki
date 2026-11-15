@@ -59,6 +59,10 @@
 * [Education & Democracy United](https://educationdemocracy.org/actions-resources/)
 * [Grief Work Support](https://griefworksupport.com/more-resources)
 * [Fired But Fighting](https://firedbutfighting.org/resources)
+* [Progressive Action Exchange](https://paxsl.org/cybersecurity/)
+* [Law Help NY](https://www.lawhelpny.org/resource/how-stay-safe-if-you-are-activist-or-helping-others)
+* [Privacy Activist Toolkit](https://privacyactivistkit.org/activist-checklists) - Adjusted our guides for a stricter threat model
+* [Humans Not Biz](https://humansnot.biz/topics/resources/digital-safety/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
@@ -153,6 +157,7 @@
 - 2026 Feb - [Kelly Hayes gave us a shoutout in her newsletter](https://organizingmythoughts.org/when-the-headlines-change-but-the-violence-doesnt/)
 - 2026 Feb - [Palestine Legal added us to their "legal resources for Palestine activists" page](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us)
 - 2026 Feb - [Heathens Against Hate - In Solidarity With ICE’s Victims](https://www.heathensagainsthate.com/in-solidarity-with-ices-victims/)
+- 2026 Feb - [The Institute for Secure Activism: New Activist Checklist and Big Tech's Non-State Censorship](https://secureactivism.org/new-activist-checklist-and-big-techs-non-state-censorship/)
 - 2026 Mar - [Kala Mendoza mentioned us in a podcast (The Bánh Mì Chronicles)](https://www.podpage.com/the-banh-mi-chronicles/emergency-episode-how-to-be-vigilant-during-ice-raids-at-airports-protests-and-more-wkala-your/)
 - 2026 Mar - [Futures Forum podcast - Sensemaking as Solidarity: Liz Neeley on cutting through noise to meet the moment](https://podimo.com/en/shows/futures-ampqif/episode/2bf24fc9-8013-51cc-a6c9-ea06d0f54a59)
 - 2026 Mar - [Creator Safety Guide: Best practices for documenting demonstrations, violence, and communities in crisis](https://newscreatorcorps.org/2026/03/creator-safety-guide-protests-demonstrations-emergencies-crisis/)
