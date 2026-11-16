@@ -127,7 +127,7 @@
 * [350 Vermont](https://www.350vermont.org/350vt-blog/migrant-justice-climate-justice)
 * [NYC Action Medical](https://nycactionmedical.com/resources/)
 * [Great Milwaukee Synod (Lutheran Church)](https://milwaukeesynod.org/immigration/)
-* [Fingers Lake People's Union (NY)](https://erbapps.com/resources.html)
+* [Fingers Lake People's Union (NY)](https://flpu.org/resources.html#:~:text=Activist%20Checklist)
 * [We Will Win NYC](https://wewillwin.nyc/mside/)
 * [Free State Coalition (Maryland)](https://freestatecoalition.org/resources/)
 * [High Desert Institute](https://highdesertinstitute.org/blog/2025-04-16-opsec-ai-meshtastic/)
@@ -148,11 +148,21 @@
 * [50501 Ventura County](https://50501vc.org/wp-content/uploads/2026/02/OpSec-Guide-5FEB2026.pdf)
 * [Housing Works NYC](https://www.housingworks.org/advocacy/ice-out-of-new-york-resources)
 * [NLG Humbolt County](https://nlg.org/humboldtca/resources#:~:text=Signal%20Security%20Checklist)
+* [Indivisible Bangor (Maine)](https://indivisiblebangor.org/2026/02/09/bcca-action-items-friday-2-6-26/)
+* [Defend 614 (Columbus, Ohio)](https://defend614.com/#:~:text=Signal%20Security)
+* [North Shore Progressive (Boston, Mass)](https://northshoreprogressives.org/protest-safety-resources#:~:text=Guide%20to%20Preparing%20for%20a%20Protest)
+* [Writers for Democratic Action Minnesota](https://northernprogressives.org/newsletter2025-09-28.html#:~:text=Activist%20Checklist)
+* [Organizing Indiana](https://organizingindiana.org/take-action#:~:text=Security%20and%20Safety%20Modules)
+* [Riot Medicine LA](https://riotmedicine.neocities.org/#:~:text=digital%20security%20checklist)
 
 ## International
 * Ireland - [Dyski Organise](https://dyskiorganise.co.uk/)
 * Russian - [The Ombudsperson for Bashkir Peoples’ Rights](https://bashkortrights.com/legal-info/)
 * Australia - [CounterAct](https://counteract.org.au/resources/safety-wellbeing/digital-privacy/)
+
+## Events / security parties
+* [Foudnations of Digital Security (Virtual)](https://www.trec.org/event/foundations-of-digital-security/#:~:text=Activist%20Checklist)
+* [Popup digital security cafe (London)](https://www.outsavvy.com/event/36010/digital-security-cafe#:~:text=Security%20Essentials%20steps)
 
 ## News / Articles / Blogs / Podcasts / Reports / Newsletters
 - 2025 Mar - [The Nexus of Privacy](https://thenexusofprivacy.net/notes-on-organizing-in-the-fediverses/#:~:text=Digital%20Security%20Checklists%20for%20Activists)
