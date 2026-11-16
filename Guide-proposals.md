@@ -16,6 +16,7 @@ If you are looking to get involved with writing/editing guides, check out the [c
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
 
+* **Define our threat model**: Would be useful for us to be more precise and for our audience to know if this site applies to them.
 * **Why use Signal disappearing messages**: Would love to have a deep dive on the importance of data minimization and the 3 steps needed to turn it on (Enable by default, delete old threads, enable for old threads).
 * **How to navigate AI**. Which features to keep disabled (Google). When to give AI access to your services (rarely). Which AI tools to use that support more privacy. Link to our AI tool.
 * **How to disable AI**
