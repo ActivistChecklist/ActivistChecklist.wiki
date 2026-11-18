@@ -16,6 +16,7 @@ If you are looking to get involved with writing/editing guides, check out the [c
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
 
+* **How to have multiple signal accounts**
 * **Define our threat model**: Would be useful for us to be more precise and for our audience to know if this site applies to them.
 * **How we write/review guides**: Something [similar to this](https://nicolasbouliane.com/projects/all-about-berlin) (but shorter)>
 * **Why use Signal disappearing messages**: Would love to have a deep dive on the importance of data minimization and the 3 steps needed to turn it on (Enable by default, delete old threads, enable for old threads).
