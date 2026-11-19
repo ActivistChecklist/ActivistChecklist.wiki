@@ -16,6 +16,7 @@ If you are looking to get involved with writing/editing guides, check out the [c
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
 
+* **How to do a basic risk assessment**
 * **How to have multiple signal accounts**
 * **Define our threat model**: Would be useful for us to be more precise and for our audience to know if this site applies to them.
 * **How we write/review guides**: Something [similar to this](https://nicolasbouliane.com/projects/all-about-berlin) (but shorter)>
@@ -34,7 +35,6 @@ Roughly sorted with more important/relevant items near the top
 * **How to organize using an alias** (pseudonym) to keep your legal name private (examples: signing up online to participate in actions, joining Signal groups, showing up to organizing meetings, etc.)
 * **How do we organize using Signal** - Use it for organizing - when to vet vs not. When to delete groups. How to moderate a group. Etc. Member badges. 
 * **How to create a numberless Signal account**
-* **How to do a basic risk assessment**
 * **Risks of using social media** (should also be a checklist item: uninstall the apps, don't put info on there!)
 * **iPhone security checklist** (every setting, minimal explanation)
 * **Digital security for undocumented folks** (we'd need an expert on the ground to write this)
