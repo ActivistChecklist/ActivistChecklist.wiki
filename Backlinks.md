@@ -25,6 +25,7 @@
 * [Civil Liberties Defense Center](https://cldc.org/defending-democracy-in-the-streets/)
 * [NTEN - Nonprofit Technology Enterprise Network](https://www.nten.org/learn/resource-hubs/cybersecurity)
 * [Bend The Arc](https://www.bendthearc.us/protest_safety_and_security)
+* [NLG NYC](https://nlgnyc.org/know-your-rights/)
 
 ## Smaller orgs/sites that have linked to us
 * [Free to Speak for All (via Greenpeace)](https://www.freetospeakforall.org/syllabus-4)
