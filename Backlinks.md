@@ -1,5 +1,6 @@
 ## Featured pieces
-* 2026 Nov - [Organizing My Thoughts (Kelly Hayes) - Holiday Travel? Secure Your Phone First](https://organizingmythoughts.org/holiday-travel-secure-your-phone-first/)
+* 2026 Nov - [Truthout - Here’s How to Secure Your Phone Ahead of Holiday Travel
+](https://activistchecklist.org/travel/?ref=organizingmythoughts.org#laptop-encryption) and copy on [Organizing My Thoughts (Kelly Hayes)](https://organizingmythoughts.org/holiday-travel-secure-your-phone-first/)
 
 ## Large orgs
 * [Electronic Frontier Foundation (EFF)](https://www.eff.org/deeplinks/2026/01/how-hackers-are-fighting-back-against-ice)
