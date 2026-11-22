@@ -22,6 +22,7 @@ Roughly sorted with more important/relevant items near the top
 * **How we write/review guides**: Something [similar to this](https://nicolasbouliane.com/projects/all-about-berlin) (but shorter)>
 * **Why use Signal disappearing messages**: Would love to have a deep dive on the importance of data minimization and the 3 steps needed to turn it on (Enable by default, delete old threads, enable for old threads).
 * **How to navigate AI**. Which features to keep disabled (Google). When to give AI access to your services (rarely). Which AI tools to use that support more privacy. Link to our AI tool.
+* **Private email**: People search "email" often in the search box. We could have a page dedicated to that.
 * **How to disable AI**
   * On your phone and laptop
   * On Zoom
