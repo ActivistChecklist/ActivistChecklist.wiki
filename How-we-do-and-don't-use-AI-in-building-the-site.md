@@ -1,5 +1,3 @@
-# How we do and do not use AI on the site
-
 AI is contributing to a lot of harms in the world including increased surveillance and we are very ciritical of the tech oligarchy, impact of data centers, and the AI industry overall. At the same time, we think AI tools are useful in some limited ways for a small volunteer project like this. 
 
 We want to be explicit about how AI is and is not used to make this site.
