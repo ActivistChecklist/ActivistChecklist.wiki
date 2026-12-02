@@ -16,6 +16,7 @@ If you are looking to get involved with writing/editing guides, check out the [c
 ## ⭐ Top ideas
 Roughly sorted with more important/relevant items near the top
 
+* **Why turning your phone off is so important (if you're going to bring it at all)**
 * **How to do a basic risk assessment**
 * **How to have multiple signal accounts**
 * **Define our threat model**: Would be useful for us to be more precise and for our audience to know if this site applies to them.
