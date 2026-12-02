@@ -15,7 +15,7 @@
 * [Palestine Legal](https://palestinelegal.org/news/2023/10/12/resources-for-advocating-for-palestine-across-us) and [their anti-doxxing page](https://palestinelegal.org/doxing)
 * [The Commons Social Change Library](https://commonslibrary.org/streetwise-steady-a-workbook-for-action-peacekeepers-or-event-marshals/)
 * [Calyx Institute](https://xcancel.com/calyxinstitute/status/2059666619803004982)
-* [Freedom Trainers](https://freedomtrainers.net/serve-the-people-a-civil-servants-guide/) and [here](https://freedomtrainers.net/what-next/)
+* [Freedom Trainers](https://freedomtrainers.net/serve-the-people-a-civil-servants-guide/) and [here](https://freedomtrainers.net/what-next/) and [here](https://freedomtrainers.net/noncooperation-library/)
 * [KQED](https://www.kqed.org/news/12070405/how-to-protect-your-information-online-in-2026)
 * [Security Planner by Consumer Reports](https://securityplanner.consumerreports.org/tool/more-anonymity-security-help)
 * [National Network of Abortion Funds](https://abortionfunds.org/power-in-our-hands-collective-care-you/) - 2026 Jan
@@ -85,6 +85,7 @@
 * [We The Builders](https://wethebuilders.org/posts/one-year-since#:~:text=guides)
 * [Your Phone At the Protest](https://yourphoneattheprotest.com/#:~:text=Activist%20Checklist%3A%20Prepare%20for%20a%20Protest)
 * [Rebecca Williams guide on burner phones](https://rebeccawilliams.info/burner-phone-101/#:~:text=Activist%20Checklist%3A%20Secondary%20Phone)
+* [404.au](https://4o4.au/links/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
@@ -158,6 +159,7 @@
 * [Writers for Democratic Action Minnesota](https://northernprogressives.org/newsletter2025-09-28.html#:~:text=Activist%20Checklist)
 * [Organizing Indiana](https://organizingindiana.org/take-action#:~:text=Security%20and%20Safety%20Modules)
 * [Riot Medicine LA](https://riotmedicine.neocities.org/#:~:text=digital%20security%20checklist)
+* [ICE Out of SLO County - Travel guide](https://iceoutofslocounty.org/manus-storage/resources/travel-and-airport-safety.pdf)
 
 ## International
 * Ireland - [Dyski Organise](https://dyskiorganise.co.uk/)
@@ -217,7 +219,7 @@
 * 2026 Mar - [Creator Safety Guide: Best practices for documenting demonstrations, violence, and communities in crisis](https://newscreatorcorps.org/2026/03/creator-safety-guide-protests-demonstrations-emergencies-crisis/)
 * 2026 Mar - [aliza's Substack: why i am back on substack](https://achilleamillefolium.substack.com/p/why-i-am-back-on-substack#:~:text=stay%20safe%20while%20traveling%20out%20there)
 * 2026 Mar - [Keep Them Coming with Kristen: Reproductive rights are workers' rights with Pamela Merritt (podcast)](https://www.podchaser.com/podcasts/keep-them-coming-with-kristen-849330/episodes/reproductive-rights-are-worker-244103995)
-* 2026 Apr - [Protect Democracy Operational Security for Coalitions](https://protectdemocracy.org/wp-content/uploads/2026/04/FINAL_-Security-Coalition-Guide-copy.pdf)
+* 2026 Apr - [Protect Democracy Operational Security for Coalitions](https://protectdemocracy.org/wp-content/uploads/2026/04/FINAL_-Security-Coalition-Guide-copy.pdf) and [web version here](https://protectdemocracy.org/work/operational-security-for-coalitions-guide/)
 * 2026 Apr - [League of Women Voters podcast - Cooper is on it. Activist Checklist mentioned in show notes](https://www.lwvme.org/node/3479)
 * 2026 Apr - [Protect Democracy - Safety & Self-Care](https://protectdemocracy.org/work/foundations-safety-and-self-care/)
 * 2026 Apr - [Sixty Inches from Center - Resources Towards Solidarity: Indianapolis](https://sixtyinchesfromcenter.org/resources-towards-solidarity-indianapolis-in/)
