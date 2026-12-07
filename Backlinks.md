@@ -166,6 +166,7 @@
 * Ireland - [Dyski Organise](https://dyskiorganise.co.uk/)
 * Russian - [The Ombudsperson for Bashkir Peoples’ Rights](https://bashkortrights.com/legal-info/)
 * Australia - [CounterAct](https://counteract.org.au/resources/safety-wellbeing/digital-privacy/)
+* Canada - [Very Offline Club](https://buttondown.com/veryofflineclub/archive/october-2026-update/
 
 ## Events / security parties
 * [Foudnations of Digital Security (Virtual)](https://www.trec.org/event/foundations-of-digital-security/#:~:text=Activist%20Checklist)
