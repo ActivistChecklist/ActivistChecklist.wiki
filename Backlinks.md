@@ -242,7 +242,7 @@
 * 2026 Oct - [Legal Aid Society NY - Digital Forensics Lab - VPN Ban Injunction, 2nd Circuit Rules on Manual Searches of Devices at the Border, Andrew Guthrie Ferguson Answers 5 Questions & More](https://digitalforensicslas.substack.com/p/vpn-ban-injunction-2nd-circuit-rules)
 * 2026 Oct - [If your group's Instagram goes dark mid-protest: The backup plan to build first](https://veritybeat.com/instagram-account-suspension-backup-plan/)
 * 2026 Nov - [Defending Democracy in the Streets](https://cldc.org/defending-democracy-in-the-streets/)
-
+* 2026 Dec - [[Keep Calm and Trust the Process](https://rys.io/en/185.html)
 
 ## Social Media
 - 2025 Jan - [Reddit post on r/TwoXPreppers](https://www.reddit.com/r/TwoXPreppers/comments/1ido5yq/digital_security_checklist_for_activists_please/)
