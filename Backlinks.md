@@ -87,6 +87,7 @@
 * [Your Phone At the Protest](https://yourphoneattheprotest.com/#:~:text=Activist%20Checklist%3A%20Prepare%20for%20a%20Protest)
 * [Rebecca Williams guide on burner phones](https://rebeccawilliams.info/burner-phone-101/#:~:text=Activist%20Checklist%3A%20Secondary%20Phone)
 * [404.au](https://4o4.au/links/)
+* [Flare](https://flareusa.org/about-flare/)
 
 ## Local groups
 * [Hands Off NYC](https://www.handsoffnyc.com/resources)
